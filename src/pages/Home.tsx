@@ -136,12 +136,11 @@ export default function Home() {
       </section>
 
       <section className="section development-callout">
-        <div className="page-width development-grid">
-          <p className="eyebrow eyebrow--light">{t("Project status")}</p>
-          <div>
-            <h2>{t("A clear vision.")}<br />{t("An honest development journey.")}</h2>
-            <p>{t("We are developing the concept around following reliability, useful carrying support, event detection, and responsible information sharing. Prototype evidence and validated results will be distinguished from simulations as development progresses.")}</p>
-            <Link to="/about#development" className="button button--ice">{t("Our Development Approach")}<ArrowRight size={18} /></Link>
+        <div className="page-width development-feature">
+          <img src="./media/robothero.webp" alt={t('ARIEL product concept reference')} width="869" height="696" loading="lazy" />
+          <div><p className="eyebrow">{t('Taking shape')}</p><h2>{t('Meet ARIEL.\nExplore the idea.')}</h2><p>{t('A new product design. An iOS App demo. A closer look at the companion we are building.')}</p>
+            <Link to="/product" className="button button--primary">{t('Explore the Product')}<ArrowRight size={18}/></Link>
+            <Link to="/about#development" className="text-link">{t('See our progress')}<ArrowRight size={16}/></Link>
           </div>
         </div>
       </section>

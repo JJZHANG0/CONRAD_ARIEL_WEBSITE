@@ -1,53 +1,13 @@
 import { useTranslation } from '../i18n/useTranslation'
-import { useRef, useState } from 'react'
 import { ArrowRight, Check, FileLock2, KeyRound, Route, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router'
 import ProductExplorer from '../scene/ProductExplorer'
-import { audiences, evaluationPriorities, workflow } from '../data/content'
-
-function WorkflowIllustration({ active }: { active: number }) {
-  const { t } = useTranslation()
-  return (
-    <svg className="workflow-illustration" viewBox="0 0 640 320" role="img" aria-label={t('{step} concept illustration', {step:t(workflow[active].name)})}>
-      <rect width="640" height="320" fill="#e8e6de" />
-      <path d="M0 244C180 214 355 274 640 216V320H0Z" fill="#c9c5ba" />
-      <path d="M0 253C195 223 377 281 640 228" fill="none" stroke="#f4f1ea" strokeWidth="2" strokeDasharray="8 12" />
-      <g transform="translate(132 102)">
-        <circle cx="0" cy="0" r="20" fill="#c98f70" />
-        <path d="M-5 23L-12 105M-8 52L-48 84M-5 55L30 83M-12 105L-43 158M-12 105L18 158" fill="none" stroke="#101c30" strokeWidth="18" strokeLinecap="round" />
-        <path d="M-19 22Q0 10 16 28" fill="none" stroke="#9ecbdd" strokeWidth="7" strokeLinecap="round" />
-      </g>
-      <g transform="translate(355 152)">
-        <rect x="-62" y="-25" width="124" height="83" rx="25" fill="#f4f1ea" stroke="#b8b8af" />
-        <rect x="-67" y="53" width="134" height="28" rx="12" fill="#30343b" />
-        <circle cx="-43" cy="83" r="24" fill="#30343b" /><circle cx="43" cy="83" r="24" fill="#30343b" />
-        <circle cx="-43" cy="83" r="9" fill="#9ecbdd" /><circle cx="43" cy="83" r="9" fill="#9ecbdd" />
-        <rect x="48" y="1" width="16" height="29" rx="6" fill="#101c30" />
-        <path d="M-36-25V-48H30V-25" fill="#d2c7b4" stroke="#b8b8af" />
-      </g>
-      {active === 0 && <g fill="none" stroke="#668f9e" strokeWidth="3"><path d="M195 180Q260 140 310 183" strokeDasharray="5 9" /><path d="M282 164L309 183L281 197" /><circle cx="260" cy="155" r="5" fill="#9ecbdd" /></g>}
-      {active === 1 && <g fill="none" stroke="#668f9e" strokeWidth="3"><path d="M424 147Q466 153 478 191" /><path d="M432 125Q494 134 512 190" /><path d="M202 84Q240 50 278 83" strokeDasharray="4 8" /><circle cx="241" cy="76" r="30" stroke="#9ecbdd" /><path d="M241 59V79L256 89" stroke="#101c30" /></g>}
-      {active === 2 && <g transform="translate(474 45)"><rect width="108" height="132" rx="8" fill="#f4f1ea" stroke="#9ca9a8" /><path d="M22 31H84M22 52H72M22 73H82" stroke="#788689" strokeWidth="4" /><path d="M54 92L68 101L88 82" fill="none" stroke="#557d89" strokeWidth="5" /></g>}
-      {active === 3 && <g><path d="M428 111Q494 63 548 102" fill="none" stroke="#668f9e" strokeWidth="3" strokeDasharray="6 8" /><circle cx="554" cy="102" r="37" fill="#101c30" /><circle cx="554" cy="91" r="10" fill="#f4f1ea" /><path d="M535 121Q554 100 573 121" fill="none" stroke="#f4f1ea" strokeWidth="8" strokeLinecap="round" /><path d="M482 63L493 74L514 50" fill="none" stroke="#557d89" strokeWidth="5" /></g>}
-      <text x="28" y="42" fill="#59656c" fontSize="13" letterSpacing="2">{t("ILLUSTRATIVE WORKFLOW · NOT LIVE DEVICE DATA")}</text>
-    </svg>
-  )
-}
+import AppShowcase from '../components/AppShowcase'
+import WorkflowCarousel from '../components/WorkflowCarousel'
+import { audiences, evaluationPriorities } from '../data/content'
 
 export default function Product() {
   const { t } = useTranslation()
-  const [activeStep, setActiveStep] = useState(0)
-  const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
-
-  const onTabKeyDown = (event: React.KeyboardEvent, index: number) => {
-    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return
-    event.preventDefault()
-    const direction = event.key === 'ArrowRight' ? 1 : -1
-    const next = (index + direction + workflow.length) % workflow.length
-    setActiveStep(next)
-    tabRefs.current[next]?.focus()
-  }
-
   return (
     <>
       <section className="product-hero section--warm">
@@ -71,23 +31,8 @@ export default function Product() {
         </div>
       </section>
 
-      <section className="section workflow-section">
-        <div className="page-width">
-          <div className="section-heading"><p className="eyebrow eyebrow--light">{t("Proposed workflow")}</p><h2>{t("From moving together")}<br />{t("to staying connected.")}</h2></div>
-          <div className="workflow-tabs" role="tablist" aria-label={t("Companion workflow")}>
-            {workflow.map((step, index) => (
-              <button key={step.name} ref={(element) => { tabRefs.current[index] = element }} type="button" role="tab" aria-selected={activeStep === index} aria-controls="workflow-panel" className={activeStep === index ? 'is-active' : ''} onClick={() => setActiveStep(index)} onKeyDown={(event) => onTabKeyDown(event, index)}>
-                <span>0{index + 1}</span>{t(step.name)}
-              </button>
-            ))}
-          </div>
-          <div id="workflow-panel" className="workflow-panel" role="tabpanel">
-            <WorkflowIllustration active={activeStep} />
-            <div className="workflow-copy" key={activeStep}><p>0{activeStep + 1} / 04</p><h3>{t(workflow[activeStep].name)}</h3><p>{t(workflow[activeStep].body)}</p></div>
-          </div>
-          <p className="workflow-disclaimer">{t("Illustrative workflow. Event detection and notification do not guarantee prevention, rescue, or a response from a contact.")}</p>
-        </div>
-      </section>
+      <AppShowcase />
+      <WorkflowCarousel />
 
       <section className="section section--warm privacy-section">
         <div className="page-width">

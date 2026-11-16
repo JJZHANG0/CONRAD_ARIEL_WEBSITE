@@ -20,7 +20,7 @@ function scan(dir){for(const name of fs.readdirSync(dir)){
   if(ts.isCallExpression(n)&&n.expression.getText(ast)==='t'&&ts.isStringLiteral(n.arguments[0])){
    assert(catalog[n.arguments[0].text],`Uncatalogued translation ${file}: ${n.arguments[0].text}`);checked++
   }
-  if(ts.isJsxExpression(n)&&n.expression&&ts.isPropertyAccessExpression(n.expression)&&['tag','title','body','question','answer','name','label'].includes(n.expression.name.text)&&!ts.isJsxAttribute(n.parent)&&!file.endsWith('LanguageSwitcher.tsx'))assert.fail(`Untranslated dynamic text ${file}: ${n.expression.getText(ast)}`)
+  if(ts.isJsxExpression(n)&&n.expression&&ts.isPropertyAccessExpression(n.expression)&&['tag','title','body','question','answer','name','label'].includes(n.expression.name.text)&&!ts.isJsxAttribute(n.parent)&&!file.endsWith('LanguageSwitcher.tsx')&&!(file.endsWith('LanguageWelcome.tsx')&&n.expression.getText(ast)==='language.label'))assert.fail(`Untranslated dynamic text ${file}: ${n.expression.getText(ast)}`)
   if(ts.isJsxText(n)&&/[a-zA-Z]/.test(n.text)&&!file.endsWith('Brand.tsx'))assert.fail(`Untranslated JSX ${file}: ${n.text}`)
   if(ts.isJsxAttribute(n)&&['aria-label','placeholder','title'].includes(n.name.getText(ast))&&n.initializer&&ts.isStringLiteral(n.initializer))assert.fail(`Untranslated attribute ${file}`)
   if(ts.isPropertyAssignment(n)&&['title','description','body','question','answer','label'].includes(n.name.getText(ast))&&ts.isStringLiteral(n.initializer)&&!file.includes('i18n'))assert(catalog[n.initializer.text],`Uncatalogued data ${file}: ${n.initializer.text}`)

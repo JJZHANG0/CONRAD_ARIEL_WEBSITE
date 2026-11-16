@@ -3,6 +3,7 @@ import { lazy, Suspense, useEffect } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import LanguageWelcome from './components/LanguageWelcome'
 
 const Home = lazy(() => import('./pages/Home'))
 const Product = lazy(() => import('./pages/Product'))
@@ -58,6 +59,7 @@ export default function App() {
   return (
     <div className="site-shell">
       <RouteEffects />
+      <LanguageWelcome />
       <a className="skip-link" href="#main-content">{t("Skip to main content")}</a>
       <Header />
       <main id="main-content">

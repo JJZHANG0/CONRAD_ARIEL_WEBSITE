@@ -1,0 +1,35 @@
+ARIEL — 四步工作流程海报制作提示词
+
+用途：Product 页 Follow / Detect / Record / Notify 图片轮播。
+请将团队原图 RobotHero.png、RobotTop.png 同时作为外观参考图上传给所使用的图像工具。下方提示词只是制作说明，本轮没有调用付费服务、生成虚构实拍或把海报当成验证证据。
+
+统一规格
+横向 16:10，建议原稿 1920×1200。关键内容放在中央 80%，便于小屏显示。输出 WebP，质量约 82–88，单张尽量 150–300 KB。所有标题和说明由网页四语文字层提供，图片不烘焙文字、品牌、数据、UI 或水印。四张保持同一机器人、人物、镜头高度及色彩体系。
+共同美术：电影感产品概念视觉；炭黑 #101113、石墨灰 #222428、银白 #F5F5F7、少量雾蓝 #6C9EFF；琥珀信号条只作点缀。自然人物比例，克制的设计感，不做赛博朋克霓虹。产品不得变成双足机器人或新增机械臂。
+
+01 Follow — 并肩的日常
+文件名：01-follow.webp
+English prompt:
+Create a cinematic editorial concept image for ARIEL, a compact four-wheel mobile companion. Match both supplied product reference images faithfully: rounded silver lid, glossy black upper body and front, flowing silver side panels, four large black wheels with fine radial hubs, curved silver wheel arches, a narrow warm amber front light. Do not redesign the robot. A young adult in understated charcoal and muted blue casual clothes walks along a clean tree-lined neighborhood pavement at blue hour; ARIEL follows at a comfortable visible distance of about one meter behind and slightly to the side. Both remain on the pavement. Show a relaxed natural stride with opposite arm and leg motion. A warm apartment window and a distant bench establish everyday life. Low three-quarter side view, 50 mm lens feeling, realistic scale with robot below waist height, full person and all wheels visible, soft blue ambient light, gentle warm window accents, grounded contact shadows, polished restrained product-design visualization. Landscape 16:10, subject group centered, subtle atmospheric depth, no text, no interface, no motion trails, no safety guarantee symbolism.
+
+02 Detect — 看见前路
+文件名：02-detect.webp
+English prompt:
+Create the second image in the same ARIEL editorial concept series, using the exact same robot from both supplied references. Low front three-quarter composition at a calm neighborhood pavement corner. ARIEL and the same adult have slowed before a small fallen branch on the walkway; the branch is visible ahead, not under a wheel. Keep a clear route around it. Focus on the real front sensor area and the person's attentive posture, without inventing additional sensors. Soft dawn or blue-hour lighting consistent with the series, charcoal surfaces, silver body, restrained mist blue accents and warm amber light strip. Foreground pavement texture, sharp midground robot and person, gently defocused street trees and buildings. Realistic size, credible wheel contact and material reflections, premium cinematic concept visualization, 16:10. No glowing scanning cones, laser grids, detection labels, fake accuracy numbers, danger drama, emergency vehicles, readable text or UI. This is an illustration of intended awareness, not evidence of proven detection.
+
+03 Record — 留下相关片段
+文件名：03-record.webp
+English prompt:
+Create the third ARIEL concept image, keeping the exact robot design from both reference images and the same subdued blue-hour neighborhood. A calm close-medium composition: the adult has stopped beside ARIEL and looks at a smartphone held naturally at chest level. The phone screen is turned partly away and contains only soft abstract shapes, no legible text, numbers, photographs or invented application interface. ARIEL is clearly visible in three-quarter view in the midground, with the black front sensor band and amber strip readable. A single fallen branch is softly visible farther along the pavement, subtly connecting this frame to the prior image. Suggest reviewing one relevant moment through composition rather than surveillance graphics. 70 mm lens feeling, shallow but useful depth of field, soft charcoal and silver palette, gentle blue reflections, human-scale proportions, grounded wheels, cinematic product concept visualization, landscape 16:10. No recording of identifiable bystanders, CCTV wall, biometric boxes, lock badges, timestamps, claims of encryption or evidence certification, no text.
+
+04 Notify — 与信任的人保持联系
+文件名：04-notify.webp
+English prompt:
+Create the fourth ARIEL editorial concept image, consistent with the same robot references and visual series. A warm, quiet domestic doorway scene at blue hour: the same adult stands comfortably beside ARIEL just outside the open front door, while a trusted family member stands inside and glances at their phone with a relaxed, attentive expression. Do not depict an emergency or rescue. Keep ARIEL fully recognizable in the lower middle of the frame, all four wheels grounded, silver lid and flowing panels, black body, thin amber signal strip. The phone is secondary and its screen faces away; no readable notification, UI or personal data. Warm interior light balances cool exterior blue, refined charcoal and silver materials, natural skin tones, restrained background furnishings, 50 mm cinematic lens feeling, full contextual composition, 16:10 landscape. Convey voluntary everyday connection without implying automatic contact, guaranteed response, medical monitoring or safety certification. No icons, floating messages, logos, text or watermark.
+
+接入步骤
+1. 将四张最终图放入 public/posters/，使用上述文件名。
+2. 修改 src/data/workflowMedia.ts 的四个 poster 字段，依次设置为 './posters/01-follow.webp' 等。
+3. 保留 fallback 字段：加载失败时自动退回现有团队产品原图或 App 演示截图。
+4. 轮播文字位于 src/data/content.ts，翻译位于 src/i18n/catalog.json；勿把语言文字做进图中。
+5. 运行 npm run build 与 npm run lint，并查看 Product 页手机、桌面、正反切换。

@@ -1020,7 +1020,7 @@
     "ja": "思春期"
   },
   "A little further. A little more independent.": {
-    "zh": "再远一点，再独立一点。",
+    "zh": "再远一点，\n再独立一点。",
     "es": "Un poco más lejos. Más autonomía.",
     "ja": "少し遠くへ。\n少し自分の力で。"
   },
@@ -1055,7 +1055,7 @@
     "ja": "中年期"
   },
   "A little time. Just for you.": {
-    "zh": "留一点时间，给自己。",
+    "zh": "留一点时间，\n给自己。",
     "es": "Un momento para ti.",
     "ja": "自分のための、\nひとときを。"
   },
@@ -1378,5 +1378,325 @@
     "zh": "悬停或点击人物卡片，了解更多。",
     "es": "Pasa el cursor sobre un retrato o selecciona una tarjeta para conocernos.",
     "ja": "写真にカーソルを合わせるか、カードを選ぶと紹介をご覧いただけます。"
+  },
+  "ARIEL": {
+    "zh": "ARIEL",
+    "es": "ARIEL",
+    "ja": "ARIEL"
+  },
+  "Choose your language.": {
+    "zh": "选择你的语言。",
+    "es": "Elige tu idioma.",
+    "ja": "言語を選んでください。"
+  },
+  "Make yourself at home. You can change this anytime.": {
+    "zh": "用熟悉的语言，认识 ARIEL。随时可以切换。",
+    "es": "Siéntete como en casa. Puedes cambiarlo cuando quieras.",
+    "ja": "使い慣れた言葉で ARIEL を。いつでも変更できます。"
+  },
+  "Continue": {
+    "zh": "继续浏览",
+    "es": "Continuar",
+    "ja": "続ける"
+  },
+  "Close language selection": {
+    "zh": "关闭语言选择",
+    "es": "Cerrar selección de idioma",
+    "ja": "言語選択を閉じる"
+  },
+  "ARIEL product concept reference": {
+    "zh": "ARIEL 产品概念参考图",
+    "es": "Imagen de referencia del concepto ARIEL",
+    "ja": "ARIEL 製品コンセプトの参考画像"
+  },
+  "3D study based on the App concept images. Some hidden surfaces are interpreted.": {
+    "zh": "根据 App 概念图重建的 3D 外观研究，未展示的结构作了推演。",
+    "es": "Estudio 3D basado en las imágenes de la App. Algunas superficies ocultas son interpretaciones.",
+    "ja": "App のコンセプト画像に基づく3Dスタディです。見えない面は推定しています。"
+  },
+  "A silver lid follows the concept silhouette. The storage layout and opening mechanism are still being developed.": {
+    "zh": "银色顶盖延续概念图的轮廓。内部收纳布局与开启方式仍在设计中。",
+    "es": "La tapa plateada sigue la silueta del concepto. El interior y la apertura siguen en desarrollo.",
+    "ja": "銀色のふたがコンセプトの輪郭を引き継ぎます。収納内部と開閉機構は設計中です。"
+  },
+  "The ARIEL App": {
+    "zh": "ARIEL 手机 App",
+    "es": "La App de ARIEL",
+    "ja": "ARIEL App"
+  },
+  "Your companion.\nA little closer.": {
+    "zh": "陪伴，\n就在手边。",
+    "es": "Tu compañero.\nUn poco más cerca.",
+    "ja": "パートナーを、\nもっと身近に。"
+  },
+  "From checking the battery to choosing who stays informed. A familiar place for the everyday details.": {
+    "zh": "查看电量、切换模式，或选择与谁分享。日常的小事，在这里一目了然。",
+    "es": "Consulta la batería, elige un modo o decide a quién informar. Los detalles cotidianos, en un solo lugar.",
+    "ja": "バッテリーの確認から共有相手の選択まで。日々の操作をひとつの場所に。"
+  },
+  "App screen previews": {
+    "zh": "App 界面预览",
+    "es": "Vistas previas de la App",
+    "ja": "App 画面プレビュー"
+  },
+  "At a glance": {
+    "zh": "设备概览",
+    "es": "De un vistazo",
+    "ja": "ひと目で確認"
+  },
+  "Device control": {
+    "zh": "设备控制",
+    "es": "Control del dispositivo",
+    "ja": "デバイス操作"
+  },
+  "Route overview": {
+    "zh": "路线概览",
+    "es": "Vista de la ruta",
+    "ja": "ルート概要"
+  },
+  "Vision & events": {
+    "zh": "视觉与事件",
+    "es": "Visión y eventos",
+    "ja": "ビジョンとイベント"
+  },
+  "Your circle": {
+    "zh": "信任圈",
+    "es": "Tu círculo",
+    "ja": "つながる人たち"
+  },
+  "Battery, mode and device status, together on the home screen.": {
+    "zh": "在首页查看电量、运行模式和设备状态。",
+    "es": "Batería, modo y estado del dispositivo en la pantalla de inicio.",
+    "ja": "ホーム画面でバッテリー、モード、デバイスの状態を確認。"
+  },
+  "Explore hardware hotspots, following controls and the stop action.": {
+    "zh": "通过产品热点了解硬件，查看跟随和停止操作。",
+    "es": "Explora los puntos del hardware y los controles de seguimiento y parada.",
+    "ja": "ハードウェアの各部と、追従・停止の操作を確認。"
+  },
+  "Review the route and companion position in the App’s offline map demo.": {
+    "zh": "在 App 的离线地图演示中查看路线与陪伴位置。",
+    "es": "Consulta la ruta y la posición en la demo del mapa sin conexión.",
+    "ja": "App のオフライン地図デモでルートと位置を確認。"
+  },
+  "See camera connection status and review the perception interface.": {
+    "zh": "查看摄像头连接状态，了解感知界面的信息组织。",
+    "es": "Consulta la conexión de la cámara y la interfaz de percepción.",
+    "ja": "カメラの接続状態と認識画面を確認。"
+  },
+  "Choose which information each trusted person can access.": {
+    "zh": "逐项选择每位信任联系人可以查看的信息。",
+    "es": "Elige qué información puede ver cada persona de confianza.",
+    "ja": "信頼する相手ごとに、共有する情報を選択。"
+  },
+  "Actual screens from our iOS demo. Chinese interface; simulated data, with hardware and cloud services not yet connected.": {
+    "zh": "来自 iOS 演示版的实际截图。界面为中文，数据为模拟，尚未连接硬件与云服务。",
+    "es": "Capturas reales de nuestra demo iOS en chino. Datos simulados; sin conexión al hardware ni a servicios en la nube.",
+    "ja": "iOS デモの実際の中国語画面です。データはシミュレーションで、ハードウェアやクラウドには未接続です。"
+  },
+  "Enlarge {screen}": {
+    "zh": "放大{screen}",
+    "es": "Ampliar {screen}",
+    "ja": "{screen}を拡大"
+  },
+  "{screen} — ARIEL App screenshot": {
+    "zh": "{screen} — ARIEL App 截图",
+    "es": "{screen} — captura de la App ARIEL",
+    "ja": "{screen} — ARIEL App の画面"
+  },
+  "View screen": {
+    "zh": "放大查看",
+    "es": "Ver pantalla",
+    "ja": "画面を拡大"
+  },
+  "Close preview": {
+    "zh": "关闭预览",
+    "es": "Cerrar vista previa",
+    "ja": "プレビューを閉じる"
+  },
+  "Four connected steps": {
+    "zh": "四步，连接陪伴",
+    "es": "Cuatro pasos conectados",
+    "ja": "つながる4つのステップ"
+  },
+  "Along the way.": {
+    "zh": "一路相伴。",
+    "es": "A lo largo del camino.",
+    "ja": "道のりを、ともに。"
+  },
+  "Follow, notice, review, connect. Explore the idea one step at a time.": {
+    "zh": "跟随、感知、记录、通知。一步一步，了解 ARIEL 的设计思路。",
+    "es": "Seguir, detectar, revisar, conectar. Descubre la idea paso a paso.",
+    "ja": "追従、検知、記録、通知。ARIEL の考え方をひとつずつ。"
+  },
+  "Carousel": {
+    "zh": "轮播",
+    "es": "Carrusel",
+    "ja": "カルーセル"
+  },
+  "Concept image / App demo": {
+    "zh": "概念图 / App 演示",
+    "es": "Imagen conceptual / demo de la App",
+    "ja": "コンセプト画像 / App デモ"
+  },
+  "Previous step": {
+    "zh": "上一步",
+    "es": "Paso anterior",
+    "ja": "前のステップ"
+  },
+  "Next step": {
+    "zh": "下一步",
+    "es": "Paso siguiente",
+    "ja": "次のステップ"
+  },
+  "Choose a step": {
+    "zh": "选择步骤",
+    "es": "Elige un paso",
+    "ja": "ステップを選ぶ"
+  },
+  "Why ARIEL": {
+    "zh": "为什么做 ARIEL",
+    "es": "Por qué ARIEL",
+    "ja": "ARIEL をつくる理由"
+  },
+  "More room\nfor everyday life.": {
+    "zh": "让日常生活，\n多一点自在。",
+    "es": "Más espacio\npara la vida diaria.",
+    "ja": "毎日に、\nもう少しのゆとりを。"
+  },
+  "We are a student team building a mobile companion for everyday journeys. We want practical help to feel easy to live with.": {
+    "zh": "我们是一支学生团队，正在为日常出行设计一台移动陪伴机器人。希望它带来的帮助实用，也容易融入生活。",
+    "es": "Somos un equipo de estudiantes que diseña un compañero móvil para los trayectos cotidianos. Queremos ofrecer ayuda práctica y fácil de integrar en la vida.",
+    "ja": "私たちは、日々の外出をともにする移動ロボットをつくる学生チームです。暮らしになじむ、実用的な手助けを目指しています。"
+  },
+  "ARIEL brings a wheeled companion and an App together. We are developing the design, trying the interactions, and learning what needs to work in the real world.": {
+    "zh": "ARIEL 把轮式机器人与手机 App 连接起来。我们正在完善外观、尝试交互，并逐步验证真实生活中的需求。",
+    "es": "ARIEL une un compañero con ruedas y una App. Desarrollamos el diseño, probamos las interacciones y aprendemos qué debe funcionar en el mundo real.",
+    "ja": "ARIEL は車輪型ロボットと App を組み合わせます。外観と操作を形にしながら、実生活で必要なことを確かめています。"
+  },
+  "Product concept · ARIEL": {
+    "zh": "产品概念 · ARIEL",
+    "es": "Concepto de producto · ARIEL",
+    "ja": "製品コンセプト · ARIEL"
+  },
+  "Room to be independent.": {
+    "zh": "自己决定，去哪里。",
+    "es": "Espacio para la autonomía.",
+    "ja": "行き先は、自分で。"
+  },
+  "The person chooses the destination. ARIEL is designed to follow their lead.": {
+    "zh": "目的地由人选择，ARIEL 的设计是跟随人的步伐。",
+    "es": "La persona elige el destino. ARIEL está diseñado para seguir su iniciativa.",
+    "ja": "目的地を決めるのは人。ARIEL はその歩みに寄り添う設計です。"
+  },
+  "Help with the everyday.": {
+    "zh": "帮上日常的小忙。",
+    "es": "Ayuda en lo cotidiano.",
+    "ja": "日々の小さな手助けを。"
+  },
+  "A walk, a bag of groceries, the route home. We start with familiar needs.": {
+    "zh": "一次散步、一袋菜、一段回家的路。我们从熟悉的需要出发。",
+    "es": "Un paseo, una bolsa de compra, el camino a casa. Partimos de necesidades familiares.",
+    "ja": "散歩、買い物袋、帰り道。身近な必要から考えます。"
+  },
+  "Connection by choice.": {
+    "zh": "分享多少，由你决定。",
+    "es": "Conectar por elección.",
+    "ja": "つながりは、自分で選ぶ。"
+  },
+  "People decide what to share and who belongs in their circle.": {
+    "zh": "分享什么、与谁分享，应当由使用者自己选择。",
+    "es": "Cada persona decide qué compartir y con quién.",
+    "ja": "何を、誰と共有するかは、使う人が決めます。"
+  },
+  "In progress": {
+    "zh": "正在推进",
+    "es": "En desarrollo",
+    "ja": "いま進めていること"
+  },
+  "What we are working on.": {
+    "zh": "我们正在做什么。",
+    "es": "En qué estamos trabajando.",
+    "ja": "私たちが取り組んでいること。"
+  },
+  "Product design": {
+    "zh": "产品设计",
+    "es": "Diseño de producto",
+    "ja": "製品デザイン"
+  },
+  "A visual concept and an interactive 3D study to explore the form.": {
+    "zh": "通过概念图和可交互的 3D 模型，研究产品外形。",
+    "es": "Un concepto visual y un estudio 3D interactivo para explorar la forma.",
+    "ja": "コンセプト画像と操作できる3Dモデルで、形を検討しています。"
+  },
+  "Concept": {
+    "zh": "概念设计",
+    "es": "Concepto",
+    "ja": "コンセプト"
+  },
+  "iOS App": {
+    "zh": "iOS App",
+    "es": "App iOS",
+    "ja": "iOS App"
+  },
+  "A working interface demo for control, maps and family permissions.": {
+    "zh": "可操作的界面演示，涵盖控制、地图与家庭授权。",
+    "es": "Una demo funcional de interfaz para control, mapas y permisos familiares.",
+    "ja": "操作、地図、家族への権限設定を試せる画面デモです。"
+  },
+  "Demo": {
+    "zh": "演示版本",
+    "es": "Demo",
+    "ja": "デモ"
+  },
+  "Real-world testing": {
+    "zh": "实际验证",
+    "es": "Pruebas reales",
+    "ja": "実環境での検証"
+  },
+  "Hardware integration and everyday trials are the next steps.": {
+    "zh": "下一步是硬件接入，以及日常环境中的试验。",
+    "es": "Los siguientes pasos son la integración del hardware y las pruebas cotidianas.",
+    "ja": "次はハードウェアの接続と、日常環境での試験です。"
+  },
+  "Ahead": {
+    "zh": "下一步",
+    "es": "Próximamente",
+    "ja": "これから"
+  },
+  "Talk with the team": {
+    "zh": "和我们聊聊",
+    "es": "Habla con el equipo",
+    "ja": "チームに話す"
+  },
+  "Tell us about your everyday.": {
+    "zh": "聊聊你的日常。",
+    "es": "Cuéntanos tu día a día.",
+    "ja": "あなたの日常を聞かせてください。"
+  },
+  "Where would a companion help? We would like to hear from you.": {
+    "zh": "在哪些时候，你希望有个伙伴帮忙？我们想听听你的想法。",
+    "es": "¿En qué momentos te ayudaría un compañero? Nos gustaría escucharte.",
+    "ja": "どんな場面でパートナーが役に立つでしょうか。あなたの声を聞きたいです。"
+  },
+  "Taking shape": {
+    "zh": "逐渐成形",
+    "es": "Tomando forma",
+    "ja": "少しずつ、形に"
+  },
+  "Meet ARIEL.\nExplore the idea.": {
+    "zh": "认识 ARIEL，\n看看新的可能。",
+    "es": "Conoce ARIEL.\nExplora la idea.",
+    "ja": "ARIEL を知る。\nそのアイデアに触れる。"
+  },
+  "A new product design. An iOS App demo. A closer look at the companion we are building.": {
+    "zh": "新的产品外观、可体验的 iOS App。近一点，了解我们正在做的陪伴机器人。",
+    "es": "Un nuevo diseño y una demo iOS. Conoce de cerca el compañero que estamos creando.",
+    "ja": "新しい製品デザインと iOS App デモ。私たちのパートナーづくりを、もう少し近くで。"
+  },
+  "See our progress": {
+    "zh": "看看我们的进展",
+    "es": "Ver nuestros avances",
+    "ja": "進捗を見る"
   }
 }

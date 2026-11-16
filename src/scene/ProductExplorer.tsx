@@ -3,12 +3,13 @@ import { useEffect, useRef, useState } from 'react'
 import { Box, ScanLine, ShoppingBag } from 'lucide-react'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { createRobot } from './Robot'
+import { createArielProductModel } from './ArielProductModel'
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
 import { COLORS, standard } from './palette'
 
 const hotspots = [
   { id: 'sensing', title: 'Following & Sensing', body: 'The forward sensor area represents the proposed sensing used to understand following relationships and potential events. Hardware selection and real-world performance remain development priorities.', icon: ScanLine },
-  { id: 'carrying', title: 'Carrying Space', body: 'An open, reachable top area is reserved for everyday items. Its final capacity, securing method, and accessibility will be refined through prototyping and user evaluation.', icon: ShoppingBag },
+  { id: 'carrying', title: 'Carrying Space', body: 'A silver lid follows the concept silhouette. The storage layout and opening mechanism are still being developed.', icon: ShoppingBag },
   { id: 'base', title: 'Mobile Base', body: 'A compact four-wheel base expresses the intended scale of the companion. Stability, maneuverability, and endurance must be evaluated before specifications are confirmed.', icon: Box },
 ] as const
 
@@ -33,7 +34,7 @@ export default function ProductExplorer() {
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, mobile ? 1.1 : 1.5))
     renderer.setSize(mount.clientWidth, mount.clientHeight)
     renderer.shadowMap.enabled = true
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap
+    renderer.shadowMap.type = THREE.PCFShadowMap
     renderer.shadowMap.autoUpdate = false
     Object.assign(window, { __SCENE_STATS__: null })
     renderer.toneMapping = THREE.ACESFilmicToneMapping
@@ -43,12 +44,19 @@ export default function ProductExplorer() {
     mount.appendChild(renderer.domElement)
 
     const scene = new THREE.Scene()
-    scene.background = new THREE.Color('#e7e5dd')
-    scene.fog = new THREE.Fog('#e7e5dd', 6, 14)
+    scene.background = new THREE.Color('#101113')
+    scene.fog = new THREE.Fog('#101113', 6, 14)
+    const pmrem = new THREE.PMREMGenerator(renderer)
+    const studio = new RoomEnvironment()
+    const environment = pmrem.fromScene(studio, .04)
+    scene.environment = environment.texture
+    scene.environmentIntensity = .9
+    studio.dispose()
+    pmrem.dispose()
     const camera = new THREE.PerspectiveCamera(36, mount.clientWidth / mount.clientHeight, 0.1, 40)
-    camera.position.set(2.45, 1.65, 2.75)
+    camera.position.set(2.65, 1.65, 3.15)
     const controls = new OrbitControls(camera, renderer.domElement)
-    controls.target.set(0, 0.62, 0)
+    controls.target.set(0, 0.65, 0)
     controls.enableDamping = true
     controls.enablePan = false
     controls.minDistance = 2.1
@@ -73,18 +81,18 @@ export default function ProductExplorer() {
     fill.position.set(4, 3, -3)
     scene.add(fill)
 
-    const ground = new THREE.Mesh(new THREE.CircleGeometry(5, 80), standard('#d5d4ca', 0.94))
+    const ground = new THREE.Mesh(new THREE.CircleGeometry(5, 80), standard('#181a1e', 0.56))
     ground.rotation.x = -Math.PI / 2
     ground.position.y = -0.015
     ground.receiveShadow = true
     scene.add(ground)
-    const ring = new THREE.Mesh(new THREE.RingGeometry(1.05, 1.065, 80), new THREE.MeshBasicMaterial({ color: '#aebbb9', transparent: true, opacity: 0.65, side: THREE.DoubleSide }))
+    const ring = new THREE.Mesh(new THREE.RingGeometry(1.05, 1.065, 80), new THREE.MeshBasicMaterial({ color: '#454851', transparent: true, opacity: 0.35, side: THREE.DoubleSide }))
     ring.rotation.x = -Math.PI / 2
     ring.position.y = 0.003
     scene.add(ring)
 
-    const robot = createRobot('none')
-    robot.group.rotation.y = -0.18
+    const robot = createArielProductModel()
+    robot.group.rotation.y = -0.10
     scene.add(robot.group)
     const projected = new THREE.Vector3()
     const worldPosition = new THREE.Vector3()
@@ -120,6 +128,7 @@ export default function ProductExplorer() {
         const x = (projected.x * 0.5 + 0.5) * mount.clientWidth
         const y = (-projected.y * 0.5 + 0.5) * mount.clientHeight
         button.style.transform = `translate3d(${x}px, ${y}px, 0)`
+        button.dataset.labelSide = x > mount.clientWidth * .5 ? 'left' : 'right'
         button.style.visibility = projected.z > 1 ? 'hidden' : 'visible'
       })
       renderer.shadowMap.needsUpdate = tick < 4 || (controlsChanged && tick % 2 === 0)
@@ -146,6 +155,7 @@ export default function ProductExplorer() {
           materials.forEach((material) => material.dispose())
         }
       })
+      environment.dispose()
       renderer.dispose()
       renderer.domElement.remove()
     }
@@ -161,7 +171,7 @@ export default function ProductExplorer() {
   return (
     <div className="product-explorer">
       <div className={`product-viewport product-viewport--${status}`}>
-        <div className="product-fallback" aria-hidden="true"><span /><i /></div>
+        <img className="product-reference-fallback" src="./media/robothero.webp" alt={t("ARIEL product concept reference")} />
         <div ref={mountRef} className="canvas-mount" />
         <div className="hotspot-layer">
           {hotspots.map((hotspot, index) => (
@@ -182,6 +192,7 @@ export default function ProductExplorer() {
         {status === 'loading' && <div className="scene-loading" role="status"><span className="loading-mark" />{t("Loading concept model…")}</div>}
         {status === 'error' && <div className="scene-error" role="status">{t("Interactive 3D is unavailable. Use the numbered feature explanations below.")}</div>}
       </div>
+      <p className="model-study-note">{t("3D study based on the App concept images. Some hidden surfaces are interpreted.")}</p>
       <div className="hotspot-detail" aria-live="polite">
         <CurrentIcon size={24} strokeWidth={1.4} aria-hidden="true" />
         <div><p>0{active + 1}{t("/ Product system")}</p><h3>{t(current.title)}</h3><p>{t(current.body)}</p></div>
