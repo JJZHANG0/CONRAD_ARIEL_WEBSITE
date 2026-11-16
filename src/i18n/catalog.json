@@ -1,0 +1,1382 @@
+{
+  "ARIEL — Every Stage. By Your Side.": {
+    "zh": "ARIEL — 每一程，都有你。",
+    "es": "ARIEL — En cada etapa. A tu lado.",
+    "ja": "ARIEL — 人生のどの道も、あなたのそばに。"
+  },
+  "A vision of lifelong mobile companionship for safer, more independent everyday journeys.": {
+    "zh": "探索一生随行的移动陪伴，让日常出行更安心、更自主。",
+    "es": "Una visión de compañía móvil para toda la vida, con más seguridad y autonomía en el día a día.",
+    "ja": "生涯にわたる移動のパートナーと、より安心で自分らしい日常の外出を目指して。"
+  },
+  "Product — ARIEL": {
+    "zh": "产品 — ARIEL",
+    "es": "Producto — ARIEL",
+    "ja": "製品 — ARIEL"
+  },
+  "Explore the proposed mobile companion, its carrying space, event-awareness workflow, and privacy principles.": {
+    "zh": "了解移动陪伴机器人概念、承载空间、事件感知流程与隐私原则。",
+    "es": "Conoce el concepto, el espacio de carga, el flujo de detección de eventos y los principios de privacidad.",
+    "ja": "移動パートナーの構想、荷物スペース、異変の検知フロー、プライバシーの考え方をご紹介します。"
+  },
+  "About Us — ARIEL": {
+    "zh": "关于我们 — ARIEL",
+    "es": "Sobre nosotros — ARIEL",
+    "ja": "私たちについて — ARIEL"
+  },
+  "Meet the motivation, design principles, and evidence-led development approach behind ARIEL.": {
+    "zh": "了解 ARIEL 的初衷、设计原则与以验证为基础的研发方式。",
+    "es": "Descubre la motivación, los principios de diseño y el desarrollo basado en pruebas de ARIEL.",
+    "ja": "ARIEL の原点、設計原則、検証を重視する開発の進め方について。"
+  },
+  "Contact Us — ARIEL": {
+    "zh": "联系我们 — ARIEL",
+    "es": "Contacto — ARIEL",
+    "ja": "お問い合わせ — ARIEL"
+  },
+  "Prepare an enquiry about personal interest, an institutional pilot, or technical collaboration.": {
+    "zh": "填写个人使用、机构试点或技术合作的咨询内容。",
+    "es": "Prepara una consulta sobre uso personal, pruebas institucionales o colaboración técnica.",
+    "ja": "個人利用、施設での試験導入、技術協力に関するお問い合わせ内容を作成できます。"
+  },
+  "Preparing the page…": {
+    "zh": "正在准备页面…",
+    "es": "Preparando la página…",
+    "ja": "ページを準備しています…"
+  },
+  "Skip to main content": {
+    "zh": "跳至主要内容",
+    "es": "Ir al contenido principal",
+    "ja": "本文へ移動"
+  },
+  "A five-stage journey through life": {
+    "zh": "五个人生阶段的成长旅程",
+    "es": "Un recorrido por cinco etapas de la vida",
+    "ja": "人生の5つのステージをたどる旅"
+  },
+  "A mobile companion for safer everyday journeys": {
+    "zh": "让日常出行更安心的移动伙伴",
+    "es": "Compañía móvil para tus recorridos diarios",
+    "ja": "日々の外出に、安心を添えるパートナー"
+  },
+  "Every Stage.": {
+    "zh": "每一程，",
+    "es": "En cada etapa.",
+    "ja": "人生のどの道も、"
+  },
+  "By Your Side.": {
+    "zh": "都有你。",
+    "es": "A tu lado.",
+    "ja": "あなたのそばに。"
+  },
+  "Life changes with every step. We are exploring a companion that moves with you—helping carry the everyday and connect you with trusted support when it matters.": {
+    "zh": "人生在每一步中变化。我们正在探索一个与你同行的伙伴，帮你承载日常所需，并在重要时刻连接值得信赖的支持。",
+    "es": "La vida cambia a cada paso. Exploramos un compañero que avance contigo, lleve lo cotidiano y te conecte con personas de confianza cuando sea importante.",
+    "ja": "一歩ごとに変わっていく毎日。必要な荷物を運び、大切なときには信頼できる人につながる。そんな、あなたと歩むパートナーを目指しています。"
+  },
+  "Begin the Journey": {
+    "zh": "开启旅程",
+    "es": "Comenzar el recorrido",
+    "ja": "旅をはじめる"
+  },
+  "Explore the Product": {
+    "zh": "探索产品",
+    "es": "Explorar el producto",
+    "ja": "製品を見る"
+  },
+  "Stage 0": {
+    "zh": "阶段 0",
+    "es": "Etapa 0",
+    "ja": "ステージ 0"
+  },
+  "Different journeys. One enduring idea.": {
+    "zh": "不同的旅程，同一个长久的心愿。",
+    "es": "Distintos caminos. Una misma idea.",
+    "ja": "それぞれの道に、変わらない想いを。"
+  },
+  "Independence supported by companionship.": {
+    "zh": "有陪伴，也有自己的方向。",
+    "es": "Compañía que acompaña tu autonomía.",
+    "ja": "自分らしく進む毎日に、寄り添う存在。"
+  },
+  "Meet the Companion": {
+    "zh": "认识这位伙伴",
+    "es": "Conoce al compañero",
+    "ja": "パートナーを知る"
+  },
+  "Concept Visualization": {
+    "zh": "概念可视化",
+    "es": "Visualización conceptual",
+    "ja": "コンセプトイメージ"
+  },
+  "A vision of lifelong companionship.": {
+    "zh": "关于一生陪伴的愿景。",
+    "es": "Una visión de compañía para toda la vida.",
+    "ja": "生涯にわたるパートナーを目指して。"
+  },
+  "Life stages": {
+    "zh": "人生阶段",
+    "es": "Etapas de la vida",
+    "ja": "人生のステージ"
+  },
+  "Scroll to move through life": {
+    "zh": "滚动，走过人生每一程",
+    "es": "Desplázate para recorrer la vida",
+    "ja": "スクロールで人生の旅をたどる"
+  },
+  "The companion concept": {
+    "zh": "陪伴机器人概念",
+    "es": "El concepto de compañía",
+    "ja": "パートナーのコンセプト"
+  },
+  "Designed around": {
+    "zh": "围绕日常，",
+    "es": "Diseñado para",
+    "ja": "いつもの暮らしを、"
+  },
+  "the everyday.": {
+    "zh": "用心设计。",
+    "es": "el día a día.",
+    "ja": "設計の中心に。"
+  },
+  "ARIEL brings practical mobility support and connected event awareness into one proposed wheeled companion.": {
+    "zh": "ARIEL 探索将实用的移动支持与互联事件感知，融入同一个轮式陪伴机器人。",
+    "es": "ARIEL reúne apoyo práctico a la movilidad y detección conectada de eventos en un concepto de compañero sobre ruedas.",
+    "ja": "ARIEL は、日常の移動支援と異変を伝える仕組みを、一台の車輪型パートナーにまとめる構想です。"
+  },
+  "Discover How It Works": {
+    "zh": "了解运作方式",
+    "es": "Descubre cómo funciona",
+    "ja": "仕組みを見る"
+  },
+  "Project status": {
+    "zh": "项目进展",
+    "es": "Estado del proyecto",
+    "ja": "プロジェクトの現在地"
+  },
+  "A clear vision.": {
+    "zh": "愿景清晰，",
+    "es": "Una visión clara.",
+    "ja": "明確なビジョンを、"
+  },
+  "An honest development journey.": {
+    "zh": "研发求实。",
+    "es": "Un desarrollo transparente.",
+    "ja": "誠実な開発で。"
+  },
+  "We are developing the concept around following reliability, useful carrying support, event detection, and responsible information sharing. Prototype evidence and validated results will be distinguished from simulations as development progresses.": {
+    "zh": "我们正围绕可靠跟随、实用承载、事件检测和负责任的信息共享推进概念研发。随着研发进展，将清楚区分原型证据、验证结果与模拟展示。",
+    "es": "Desarrollamos el concepto en torno a un seguimiento fiable, una carga útil, la detección de eventos y el uso responsable de la información. Distinguiremos las pruebas de prototipos y los resultados validados de las simulaciones.",
+    "ja": "追従の信頼性、荷物運搬、異変の検知、責任ある情報共有を軸に開発を進めています。試作機で得られた証拠や検証結果は、シミュレーションと明確に区別してお伝えします。"
+  },
+  "Our Development Approach": {
+    "zh": "我们的研发方式",
+    "es": "Nuestro enfoque de desarrollo",
+    "ja": "開発の進め方"
+  },
+  "ILLUSTRATIVE WORKFLOW · NOT LIVE DEVICE DATA": {
+    "zh": "流程示意 · 非设备实时数据",
+    "es": "FLUJO ILUSTRATIVO · NO SON DATOS EN DIRECTO",
+    "ja": "フローの模式図 · 機器のリアルタイムデータではありません"
+  },
+  "The product concept": {
+    "zh": "产品概念",
+    "es": "El concepto de producto",
+    "ja": "製品コンセプト"
+  },
+  "A companion": {
+    "zh": "一个伙伴，",
+    "es": "Un compañero",
+    "ja": "いつもの道を、"
+  },
+  "that moves with you.": {
+    "zh": "与你同行。",
+    "es": "que avanza contigo.",
+    "ja": "ともに進む。"
+  },
+  "A proposed wheeled mobile companion combining user following, everyday carrying, route awareness, and authorized event sharing.": {
+    "zh": "一个轮式移动陪伴机器人构想，结合用户跟随、日常承载、路径感知与经授权的事件信息共享。",
+    "es": "Un concepto de compañero móvil sobre ruedas que combina seguimiento, transporte cotidiano, percepción del recorrido y comunicación autorizada de eventos.",
+    "ja": "ユーザーへの追従、日常の荷物運搬、経路の把握、許可に基づく異変の共有を組み合わせた、車輪型の移動パートナー構想です。"
+  },
+  "One concept. Four connected forms of support.": {
+    "zh": "一个概念，四种相互连接的支持。",
+    "es": "Un concepto. Cuatro formas de apoyo conectadas.",
+    "ja": "ひとつの構想に、つながる4つの支援。"
+  },
+  "Who it is for": {
+    "zh": "为谁而设计",
+    "es": "Para quién está pensado",
+    "ja": "どんな方のために"
+  },
+  "Different needs.": {
+    "zh": "需求不同，",
+    "es": "Necesidades distintas.",
+    "ja": "それぞれのニーズに、"
+  },
+  "Shared independence.": {
+    "zh": "同样向往自主。",
+    "es": "Una autonomía compartida.",
+    "ja": "自分らしい毎日を。"
+  },
+  "Designed around the person moving, with consideration for the people and organizations who support them.": {
+    "zh": "以出行者为中心，也考虑身边提供支持的人与机构。",
+    "es": "Diseñado alrededor de quien se desplaza, teniendo en cuenta a las personas y organizaciones que le apoyan.",
+    "ja": "移動する本人を中心に、その方を支える人や組織にも配慮して設計します。"
+  },
+  "Proposed workflow": {
+    "zh": "拟议工作流程",
+    "es": "Flujo de funcionamiento propuesto",
+    "ja": "想定する動作の流れ"
+  },
+  "From moving together": {
+    "zh": "从一路同行，",
+    "es": "De avanzar juntos",
+    "ja": "一緒に進むことから、"
+  },
+  "to staying connected.": {
+    "zh": "到保持连接。",
+    "es": "a seguir conectados.",
+    "ja": "つながり続けることへ。"
+  },
+  "Companion workflow": {
+    "zh": "陪伴机器人工作流程",
+    "es": "Funcionamiento del compañero",
+    "ja": "パートナーの動作フロー"
+  },
+  "Illustrative workflow. Event detection and notification do not guarantee prevention, rescue, or a response from a contact.": {
+    "zh": "此处为流程示意。事件检测与通知不保证预防事件、实施救援或联系人作出回应。",
+    "es": "Flujo ilustrativo. La detección y las notificaciones no garantizan la prevención, el rescate ni la respuesta de un contacto.",
+    "ja": "フローの模式図です。異変の検知や通知は、事故の予防、救助、連絡先からの応答を保証するものではありません。"
+  },
+  "Privacy by design": {
+    "zh": "隐私融入设计",
+    "es": "Privacidad desde el diseño",
+    "ja": "設計段階からのプライバシー配慮"
+  },
+  "Support should respect": {
+    "zh": "提供支持，",
+    "es": "Apoyar también es respetar",
+    "ja": "支援とともに、"
+  },
+  "personal boundaries.": {
+    "zh": "也尊重个人边界。",
+    "es": "los límites personales.",
+    "ja": "個人の領域も大切に。"
+  },
+  "Permission-Based Sharing": {
+    "zh": "经授权的信息共享",
+    "es": "Información compartida con permiso",
+    "ja": "許可に基づく情報共有"
+  },
+  "Information sharing should follow clear user authorization and defined access.": {
+    "zh": "信息共享应遵循明确的用户授权和访问权限。",
+    "es": "La información debe compartirse con autorización clara del usuario y permisos de acceso definidos.",
+    "ja": "情報の共有には、明確なユーザーの許可とアクセス範囲の設定が必要です。"
+  },
+  "Protected Event Information": {
+    "zh": "保护事件信息",
+    "es": "Protección de la información",
+    "ja": "異変に関する情報の保護"
+  },
+  "Encryption and integrity protection are part of the proposed approach to handling relevant records.": {
+    "zh": "加密与完整性保护是处理相关记录的拟议方案的一部分。",
+    "es": "El cifrado y la protección de la integridad forman parte del enfoque propuesto para gestionar los registros.",
+    "ja": "関連する記録の取り扱いでは、暗号化とデータの完全性保護を構想に含めています。"
+  },
+  "Relevant Information, Clear Control": {
+    "zh": "信息相关，控制清晰",
+    "es": "Información pertinente, control claro",
+    "ja": "必要な情報を、わかりやすく管理"
+  },
+  "The design should make it understandable what is recorded, who may receive it, and why.": {
+    "zh": "设计应让人清楚理解：记录什么、谁能接收，以及为什么。",
+    "es": "El diseño debe explicar qué se registra, quién puede recibirlo y por qué.",
+    "ja": "何を記録し、誰に届け、なぜ必要なのかがわかる設計を目指します。"
+  },
+  "Evaluation priorities": {
+    "zh": "重点验证方向",
+    "es": "Prioridades de evaluación",
+    "ja": "検証で重視すること"
+  },
+  "What we": {
+    "zh": "需要证明的，",
+    "es": "Lo que debemos",
+    "ja": "役立つことを、"
+  },
+  "need to prove.": {
+    "zh": "是实际表现。",
+    "es": "demostrar.",
+    "ja": "確かめていく。"
+  },
+  "A useful companion must work beyond a polished demonstration. Our evaluation priorities focus on performance that matters in everyday use.": {
+    "zh": "真正有用的伙伴，需要走出精心准备的演示。我们将重点验证日常使用中切实重要的表现。",
+    "es": "Un compañero útil debe funcionar más allá de una demostración cuidada. Evaluamos el rendimiento que importa en el uso diario.",
+    "ja": "役立つパートナーには、整えられたデモだけでは測れない力が必要です。日常で本当に重要な性能を中心に検証します。"
+  },
+  "Evaluation Priority": {
+    "zh": "重点验证项",
+    "es": "Prioridad de evaluación",
+    "ja": "重点検証項目"
+  },
+  "Adoption & service": {
+    "zh": "采用方式与服务",
+    "es": "Adopción y servicios",
+    "ja": "導入とサービス"
+  },
+  "Ways to bring companionship": {
+    "zh": "让陪伴，",
+    "es": "Cómo llevar la compañía",
+    "ja": "パートナーを、"
+  },
+  "into everyday life.": {
+    "zh": "融入日常生活。",
+    "es": "a la vida cotidiana.",
+    "ja": "日々の暮らしへ。"
+  },
+  "Hardware": {
+    "zh": "硬件",
+    "es": "Hardware",
+    "ja": "ハードウェア"
+  },
+  "A proposed purchase model for the physical companion.": {
+    "zh": "拟议通过购买方式提供实体陪伴机器人。",
+    "es": "Se contempla un modelo de compra del compañero físico.",
+    "ja": "本体の購入による提供を想定しています。"
+  },
+  "Optional Services": {
+    "zh": "可选服务",
+    "es": "Servicios opcionales",
+    "ja": "オプションサービス"
+  },
+  "Potential subscriptions for secure event storage and authorized contact notifications.": {
+    "zh": "探索安全事件存储与授权联系人通知等订阅服务。",
+    "es": "Posibles suscripciones para almacenar eventos de forma segura y avisar a contactos autorizados.",
+    "ja": "異変の記録の安全な保存や、許可された連絡先への通知などの定額サービスを検討しています。"
+  },
+  "Institutional Deployment": {
+    "zh": "机构部署",
+    "es": "Despliegue institucional",
+    "ja": "施設・組織への導入"
+  },
+  "Pilot and deployment packages that may include onboarding, fleet management, maintenance, and software support.": {
+    "zh": "试点与部署方案可能包括使用培训、设备群管理、维护和软件支持。",
+    "es": "Las pruebas y los despliegues podrían incluir formación, gestión de flotas, mantenimiento y soporte de software.",
+    "ja": "試験導入や本格導入では、利用開始の支援、複数台の管理、保守、ソフトウェアサポートなどを想定しています。"
+  },
+  "Pricing and service scope will be defined through product development and pilot learning.": {
+    "zh": "价格与服务范围将结合产品研发和试点经验确定。",
+    "es": "El precio y el alcance se definirán durante el desarrollo y las pruebas piloto.",
+    "ja": "価格とサービスの範囲は、開発と試験導入で得られる知見をもとに決定します。"
+  },
+  "Discuss a Pilot": {
+    "zh": "洽谈试点",
+    "es": "Consultar sobre una prueba piloto",
+    "ja": "試験導入について相談"
+  },
+  "Independence": {
+    "zh": "自主出行",
+    "es": "Autonomía",
+    "ja": "自分らしく進む"
+  },
+  "Support people in making their own journeys.": {
+    "zh": "支持人们走自己的路。",
+    "es": "Apoyar a las personas para que hagan sus propios recorridos.",
+    "ja": "自分で選んだ道を進むことを支えます。"
+  },
+  "Practical Usefulness": {
+    "zh": "日常实用",
+    "es": "Utilidad práctica",
+    "ja": "暮らしに役立つ"
+  },
+  "Make the companion helpful in ordinary routines, including carrying daily essentials.": {
+    "zh": "让伙伴在普通日常中提供帮助，包括承载随身所需。",
+    "es": "Ser útil en las rutinas habituales, incluido el transporte de objetos cotidianos.",
+    "ja": "日用品の運搬など、いつもの暮らしで役立つことを大切にします。"
+  },
+  "Responsible Connection": {
+    "zh": "负责任的连接",
+    "es": "Conexión responsable",
+    "ja": "責任あるつながり"
+  },
+  "Treat authorization, privacy, and clear communication as product requirements.": {
+    "zh": "将授权、隐私和清晰沟通作为产品要求。",
+    "es": "Tratar la autorización, la privacidad y la comunicación clara como requisitos del producto.",
+    "ja": "許可、プライバシー、わかりやすい伝達を製品の要件とします。"
+  },
+  "Evidence Before Claims": {
+    "zh": "先验证，再承诺",
+    "es": "Pruebas antes que promesas",
+    "ja": "主張の前に検証を"
+  },
+  "Evaluate performance and distinguish demonstrated results from future goals.": {
+    "zh": "评估性能，区分已展示的结果与未来目标。",
+    "es": "Evaluar el rendimiento y distinguir los resultados demostrados de las metas futuras.",
+    "ja": "性能を評価し、確認できた結果と将来の目標を区別します。"
+  },
+  "Understand": {
+    "zh": "理解",
+    "es": "Comprender",
+    "ja": "理解する"
+  },
+  "Explore user needs, familiar routes, and the responsibilities of trusted contacts and service providers.": {
+    "zh": "了解用户需求、熟悉的路线，以及可信联系人和服务提供方的职责。",
+    "es": "Explorar necesidades, rutas habituales y responsabilidades de contactos de confianza y proveedores de servicios.",
+    "ja": "利用者のニーズや日々の経路、信頼できる連絡先やサービス提供者の役割を理解します。"
+  },
+  "Build": {
+    "zh": "构建",
+    "es": "Desarrollar",
+    "ja": "つくる"
+  },
+  "Develop the mobile platform, following behavior, event-handling workflow, and user interactions.": {
+    "zh": "开发移动平台、跟随行为、事件处理流程与用户交互。",
+    "es": "Desarrollar la plataforma móvil, el seguimiento, la gestión de eventos y la interacción con el usuario.",
+    "ja": "移動プラットフォーム、追従動作、異変への対応フロー、ユーザーとのやり取りを開発します。"
+  },
+  "Evaluate": {
+    "zh": "评估",
+    "es": "Evaluar",
+    "ja": "検証する"
+  },
+  "Measure reliability, false alarms, usability, privacy controls, and communication performance.": {
+    "zh": "衡量可靠性、误报、易用性、隐私控制与通信表现。",
+    "es": "Medir fiabilidad, falsas alarmas, facilidad de uso, controles de privacidad y comunicación.",
+    "ja": "信頼性、誤報、使いやすさ、プライバシー管理、通信性能を評価します。"
+  },
+  "Learn": {
+    "zh": "学习",
+    "es": "Aprender",
+    "ja": "学ぶ"
+  },
+  "Use pilot feedback to refine product scope, support requirements, and commercial assumptions.": {
+    "zh": "用试点反馈完善产品范围、支持要求与商业假设。",
+    "es": "Usar los comentarios de las pruebas para ajustar el alcance, las necesidades de soporte y las hipótesis comerciales.",
+    "ja": "試験導入での声をもとに、製品の範囲、支援体制、事業上の仮説を見直します。"
+  },
+  "Why we are here": {
+    "zh": "我们的初衷",
+    "es": "Nuestra razón de ser",
+    "ja": "私たちの原点"
+  },
+  "Built around the freedom": {
+    "zh": "为了自由，",
+    "es": "Pensado para la libertad",
+    "ja": "自分の意志で、"
+  },
+  "to keep going.": {
+    "zh": "也为了继续前行。",
+    "es": "de seguir adelante.",
+    "ja": "歩み続ける。"
+  },
+  "An ordinary journey can mean independence: going for a walk, carrying groceries, or finding your way home. ARIEL began with a question: how could a mobile robot offer practical help while keeping trusted people better informed when something unusual happens?": {
+    "zh": "一次普通的出行，也可以意味着自主：散步、买菜，或找到回家的路。ARIEL 始于一个问题：移动机器人怎样提供实用帮助，并在发生异常时，让值得信赖的人更好地了解情况？",
+    "es": "Un paseo, llevar la compra o volver a casa pueden expresar autonomía. ARIEL nació de una pregunta: ¿cómo podría un robot móvil ayudar de forma práctica y mantener informadas a personas de confianza cuando ocurra algo inusual?",
+    "ja": "散歩に出る、買い物を運ぶ、家への道をたどる。何気ない外出にも、自立の意味があります。移動ロボットが実用的に手助けし、異変の際には信頼できる人に状況を伝えられないか。その問いから ARIEL は始まりました。"
+  },
+  "Our motivation": {
+    "zh": "驱动我们的想法",
+    "es": "Nuestra motivación",
+    "ja": "私たちの想い"
+  },
+  "Everyday independence deserves thoughtful support.": {
+    "zh": "日常的自主，值得细致的支持。",
+    "es": "La autonomía cotidiana merece un apoyo atento.",
+    "ja": "自分らしい毎日に、心を配った支援を。"
+  },
+  "Personal-safety apps, location sharing, wearables, cameras, and carrying aids each address different needs. Our project explores how mobile companionship, event awareness, practical carrying, and authorized communication could work together in one system.": {
+    "zh": "安全应用、位置共享、穿戴设备、摄像头和搬运工具分别回应不同需求。我们探索如何把移动陪伴、事件感知、实用承载和授权通信结合在同一个系统中。",
+    "es": "Las aplicaciones de seguridad, la ubicación compartida, los dispositivos vestibles, las cámaras y las ayudas de carga responden a necesidades distintas. Exploramos cómo reunir compañía móvil, detección de eventos, transporte útil y comunicación autorizada en un solo sistema.",
+    "ja": "安全支援アプリ、位置情報の共有、ウェアラブル機器、カメラ、運搬補助具は、それぞれ異なるニーズに応えています。私たちは、移動の付き添い、異変の把握、荷物運搬、許可に基づく連絡をひとつの仕組みにまとめる可能性を探っています。"
+  },
+  "We focus on women seeking additional support during independent travel and older adults with everyday mobility needs, while considering the families and organizations involved in their support networks.": {
+    "zh": "我们关注希望在独自出行时获得额外支持的女性，以及有日常移动需求的老年人，同时考虑支持网络中的家人与机构。",
+    "es": "Nos centramos en mujeres que buscan apoyo adicional al desplazarse por su cuenta y en personas mayores con necesidades de movilidad diaria, teniendo en cuenta a sus familias y organizaciones de apoyo.",
+    "ja": "一人での外出に追加の支援を求める女性や、日常の移動にニーズのある高齢の方を中心に、その方々を支える家族や組織にも目を向けています。"
+  },
+  "Design principles": {
+    "zh": "设计原则",
+    "es": "Principios de diseño",
+    "ja": "設計の原則"
+  },
+  "A companion should earn": {
+    "zh": "真正融入日常的伙伴，",
+    "es": "Un compañero debe ganarse",
+    "ja": "暮らしの中で、"
+  },
+  "its place in daily life.": {
+    "zh": "要靠实用赢得信任。",
+    "es": "su lugar en la vida diaria.",
+    "ja": "必要とされる存在に。"
+  },
+  "Development Approach": {
+    "zh": "研发方式",
+    "es": "Enfoque de desarrollo",
+    "ja": "開発の進め方"
+  },
+  "From an idea": {
+    "zh": "从想法，",
+    "es": "De la idea",
+    "ja": "アイデアから、"
+  },
+  "to evidence.": {
+    "zh": "走向验证。",
+    "es": "a las pruebas.",
+    "ja": "確かな検証へ。"
+  },
+  "An intended way of working, with room to learn from real people and real conditions.": {
+    "zh": "这是我们计划采用的工作方式，并将从真实的人与真实的环境中持续学习。",
+    "es": "Una forma de trabajar prevista, abierta al aprendizaje con personas y situaciones reales.",
+    "ja": "実際の利用者や環境から学びながら進める、私たちの開発方針です。"
+  },
+  "These steps describe our intended development approach, rather than a claim that every stage has been completed.": {
+    "zh": "这些步骤描述的是计划中的研发方式，并不表示每个阶段都已完成。",
+    "es": "Estos pasos describen el enfoque previsto; no significan que todas las etapas estén completadas.",
+    "ja": "これらは予定する開発の進め方であり、すべての段階が完了しているという意味ではありません。"
+  },
+  "The project": {
+    "zh": "关于项目",
+    "es": "El proyecto",
+    "ja": "プロジェクトについて"
+  },
+  "A student-led project,": {
+    "zh": "由学生发起，",
+    "es": "Un proyecto estudiantil,",
+    "ja": "学生の発想から、"
+  },
+  "built through collaboration.": {
+    "zh": "在协作中成长。",
+    "es": "construido en colaboración.",
+    "ja": "協働で育てる。"
+  },
+  "ARIEL is a student-led innovation project exploring the intersection of robotics, personal safety, and everyday independence.": {
+    "zh": "ARIEL 是一个学生主导的创新项目，探索机器人技术、个人安全与日常自主生活的交汇点。",
+    "es": "ARIEL es un proyecto de innovación liderado por estudiantes que explora la unión entre robótica, seguridad personal y autonomía cotidiana.",
+    "ja": "ARIEL は、ロボット技術、個人の安全、自立した日常生活の接点を探る、学生主導のイノベーションプロジェクトです。"
+  },
+  "Team profiles will be added as project information is confirmed.": {
+    "zh": "项目资料确认后，我们将补充团队介绍。",
+    "es": "Añadiremos los perfiles del equipo cuando se confirme la información del proyecto.",
+    "ja": "プロジェクト情報の確認後、チームの紹介を追加します。"
+  },
+  "Collaborate with us": {
+    "zh": "与我们合作",
+    "es": "Colabora con nosotros",
+    "ja": "一緒につくりませんか"
+  },
+  "Help shape": {
+    "zh": "一起塑造，",
+    "es": "Ayúdanos a crear",
+    "ja": "役立つパートナーを、"
+  },
+  "a useful companion.": {
+    "zh": "真正有用的伙伴。",
+    "es": "un compañero útil.",
+    "ja": "ともに考える。"
+  },
+  "We welcome conversations with prospective users, families, community organizations, eldercare providers, and technical collaborators.": {
+    "zh": "欢迎潜在用户、家属、社区组织、养老服务机构与技术合作伙伴交流。",
+    "es": "Queremos conversar con posibles usuarios, familias, organizaciones comunitarias, proveedores de atención a mayores y colaboradores técnicos.",
+    "ja": "利用を検討される方、ご家族、地域団体、高齢者支援の事業者、技術協力者との対話をお待ちしています。"
+  },
+  "Start a Conversation": {
+    "zh": "开启交流",
+    "es": "Iniciar una conversación",
+    "ja": "相談をはじめる"
+  },
+  "Personal Use": {
+    "zh": "个人使用",
+    "es": "Uso personal",
+    "ja": "個人での利用"
+  },
+  "Community / Eldercare Pilot": {
+    "zh": "社区／养老试点",
+    "es": "Prueba comunitaria o de atención a mayores",
+    "ja": "地域・高齢者施設での試験導入"
+  },
+  "Technical Collaboration": {
+    "zh": "技术合作",
+    "es": "Colaboración técnica",
+    "ja": "技術協力"
+  },
+  "General Enquiry": {
+    "zh": "一般咨询",
+    "es": "Consulta general",
+    "ja": "その他のお問い合わせ"
+  },
+  "Is the product available to buy?": {
+    "zh": "现在可以购买产品吗？",
+    "es": "¿Ya se puede comprar el producto?",
+    "ja": "製品は購入できますか？"
+  },
+  "This website presents a product concept. Availability, pricing, and pilot arrangements have not yet been confirmed.": {
+    "zh": "本网站展示的是产品概念。上市时间、价格和试点安排尚未确定。",
+    "es": "Este sitio presenta un concepto de producto. La disponibilidad, el precio y las pruebas piloto aún no están confirmados.",
+    "ja": "このサイトは製品の構想を紹介しています。販売時期、価格、試験導入の予定はまだ確定していません。"
+  },
+  "Who is the project designed for?": {
+    "zh": "项目面向哪些人群？",
+    "es": "¿Para quién está pensado el proyecto?",
+    "ja": "どのような方を対象としていますか？"
+  },
+  "The current focus is women seeking additional support during independent travel and older adults with everyday mobility needs.": {
+    "zh": "目前重点关注希望在独自出行时获得额外支持的女性，以及有日常移动需求的老年人。",
+    "es": "El enfoque actual son mujeres que buscan apoyo adicional al viajar por su cuenta y personas mayores con necesidades de movilidad diaria.",
+    "ja": "現在は、一人での外出に追加の支援を求める女性と、日常の移動にニーズのある高齢の方を主な対象としています。"
+  },
+  "Does it replace a caregiver or emergency service?": {
+    "zh": "它会替代照护人员或紧急服务吗？",
+    "es": "¿Sustituye a un cuidador o a los servicios de emergencia?",
+    "ja": "介護者や緊急サービスの代わりになりますか？"
+  },
+  "No. The concept is intended to provide additional support. It does not replace adult supervision, professional care, or emergency services.": {
+    "zh": "不会。这个概念旨在提供额外支持，不替代成人监护、专业照护或紧急服务。",
+    "es": "No. El concepto ofrece apoyo adicional. No sustituye la supervisión adulta, la atención profesional ni los servicios de emergencia.",
+    "ja": "いいえ。あくまで追加の支援を目指す構想です。大人による見守り、専門的なケア、緊急サービスの代わりにはなりません。"
+  },
+  "Are the website scenarios real demonstrations?": {
+    "zh": "网站场景是真实演示吗？",
+    "es": "¿Las escenas del sitio son demostraciones reales?",
+    "ja": "サイトの場面は実機のデモですか？"
+  },
+  "The 3D journeys and interactive workflows are conceptual illustrations. Any future prototype evidence should be clearly identified.": {
+    "zh": "3D 旅程与交互流程均为概念示意。未来的任何原型证据都应清楚标注。",
+    "es": "Los recorridos 3D y los flujos interactivos son ilustraciones conceptuales. Las futuras pruebas de prototipos deberán identificarse claramente.",
+    "ja": "3D の旅や操作できるフローは、構想を伝えるためのイメージです。今後、試作機による検証を紹介する際は、その旨を明記します。"
+  },
+  "Please enter your name.": {
+    "zh": "请输入姓名。",
+    "es": "Introduce tu nombre.",
+    "ja": "お名前を入力してください。"
+  },
+  "Please enter your email.": {
+    "zh": "请输入电子邮箱。",
+    "es": "Introduce tu correo electrónico.",
+    "ja": "メールアドレスを入力してください。"
+  },
+  "Please enter a valid email address.": {
+    "zh": "请输入有效的电子邮箱地址。",
+    "es": "Introduce una dirección de correo válida.",
+    "ja": "有効なメールアドレスを入力してください。"
+  },
+  "Please choose an enquiry type.": {
+    "zh": "请选择咨询类型。",
+    "es": "Elige un tipo de consulta.",
+    "ja": "お問い合わせの種類を選択してください。"
+  },
+  "Please tell us what you would like to explore.": {
+    "zh": "请告诉我们你希望交流的内容。",
+    "es": "Cuéntanos qué te gustaría explorar.",
+    "ja": "ご相談の内容を入力してください。"
+  },
+  "Copying is unavailable in this browser. Please select your message and copy it manually.": {
+    "zh": "此浏览器暂时无法复制，请选中内容后手动复制。",
+    "es": "Este navegador no permite copiar. Selecciona tu mensaje y cópialo manualmente.",
+    "ja": "このブラウザーではコピーできません。内容を選択して手動でコピーしてください。"
+  },
+  "Contact the project": {
+    "zh": "联系项目团队",
+    "es": "Contacta con el proyecto",
+    "ja": "プロジェクトへのお問い合わせ"
+  },
+  "Let’s take the next": {
+    "zh": "下一步，",
+    "es": "Demos el siguiente",
+    "ja": "次の一歩を、"
+  },
+  "step together.": {
+    "zh": "一起走。",
+    "es": "paso juntos.",
+    "ja": "一緒に。"
+  },
+  "Interested in the concept, a future pilot, or a possible collaboration? Tell us what you would like to explore.": {
+    "zh": "想了解概念、未来试点或合作机会？告诉我们你希望探索的方向。",
+    "es": "¿Te interesa el concepto, una futura prueba piloto o una colaboración? Cuéntanos qué te gustaría explorar.",
+    "ja": "構想、今後の試験導入、協力の可能性について、ご関心のあることをお聞かせください。"
+  },
+  "Choose a starting point": {
+    "zh": "选择交流的起点",
+    "es": "Elige un punto de partida",
+    "ja": "ご相談のきっかけ"
+  },
+  "What would you like": {
+    "zh": "你希望，",
+    "es": "¿Qué te gustaría",
+    "ja": "どのようなことを、"
+  },
+  "to explore?": {
+    "zh": "探索什么？",
+    "es": "explorar?",
+    "ja": "一緒に考えましょうか。"
+  },
+  "Selected": {
+    "zh": "已选择",
+    "es": "Seleccionado",
+    "ja": "選択済み"
+  },
+  "Select this enquiry": {
+    "zh": "选择此类咨询",
+    "es": "Elegir esta consulta",
+    "ja": "この種類を選ぶ"
+  },
+  "Prepare an enquiry": {
+    "zh": "准备咨询内容",
+    "es": "Prepara una consulta",
+    "ja": "お問い合わせ内容の作成"
+  },
+  "A conversation": {
+    "zh": "好的交流，",
+    "es": "Una conversación",
+    "ja": "対話は、"
+  },
+  "starts with context.": {
+    "zh": "从了解背景开始。",
+    "es": "empieza con contexto.",
+    "ja": "背景を知ることから。"
+  },
+  "Share only what is useful for an initial conversation. This preview keeps the enquiry in your browser and copies it for you.": {
+    "zh": "只需分享初次交流所需的信息。此预览会将咨询内容保留在浏览器中，供你复制使用。",
+    "es": "Comparte solo lo útil para una primera conversación. Esta vista previa mantiene la consulta en tu navegador y te permite copiarla.",
+    "ja": "初回のご相談に役立つ情報だけをご記入ください。このプレビューでは、内容をブラウザー内に保持し、コピーできるようにします。"
+  },
+  "Please avoid including sensitive personal, medical, or incident information in this enquiry.": {
+    "zh": "请勿在咨询中填写敏感的个人、医疗或事件信息。",
+    "es": "Evita incluir información personal, médica o sobre incidentes que sea sensible.",
+    "ja": "機微な個人情報、医療情報、事故などの詳細は記入しないでください。"
+  },
+  "Name": {
+    "zh": "姓名",
+    "es": "Nombre",
+    "ja": "お名前"
+  },
+  "Required": {
+    "zh": "必填",
+    "es": "Obligatorio",
+    "ja": "必須"
+  },
+  "Email": {
+    "zh": "电子邮箱",
+    "es": "Correo electrónico",
+    "ja": "メールアドレス"
+  },
+  "Organization": {
+    "zh": "所属机构",
+    "es": "Organización",
+    "ja": "所属"
+  },
+  "Optional": {
+    "zh": "选填",
+    "es": "Opcional",
+    "ja": "任意"
+  },
+  "I’m interested in": {
+    "zh": "我感兴趣的是",
+    "es": "Me interesa",
+    "ja": "ご関心のある内容"
+  },
+  "Select an enquiry type": {
+    "zh": "请选择咨询类型",
+    "es": "Selecciona un tipo de consulta",
+    "ja": "種類を選択してください"
+  },
+  "Message": {
+    "zh": "咨询内容",
+    "es": "Mensaje",
+    "ja": "お問い合わせ内容"
+  },
+  "Copy Enquiry": {
+    "zh": "复制咨询内容",
+    "es": "Copiar consulta",
+    "ja": "内容をコピー"
+  },
+  "This preview does not send messages. You can copy your enquiry; a contact channel will be added when confirmed.": {
+    "zh": "此预览不会发送消息。你可以复制咨询内容；联系渠道确认后将补充公布。",
+    "es": "Esta vista previa no envía mensajes. Puedes copiar tu consulta; añadiremos un canal de contacto cuando esté confirmado.",
+    "ja": "このプレビューからメッセージは送信されません。内容をコピーしてお使いいただけます。連絡窓口は確認後に掲載します。"
+  },
+  "Enquiry copied. No message has been sent.": {
+    "zh": "咨询内容已复制，尚未发送消息。",
+    "es": "Consulta copiada. No se ha enviado ningún mensaje.",
+    "ja": "内容をコピーしました。メッセージは送信されていません。"
+  },
+  "Common questions": {
+    "zh": "常见问题",
+    "es": "Preguntas frecuentes",
+    "ja": "よくあるご質問"
+  },
+  "Clear answers.": {
+    "zh": "解答清楚，",
+    "es": "Respuestas claras.",
+    "ja": "わかりやすい答えと、"
+  },
+  "Honest boundaries.": {
+    "zh": "边界坦诚。",
+    "es": "Límites honestos.",
+    "ja": "誠実な説明を。"
+  },
+  "Home": {
+    "zh": "首页",
+    "es": "Inicio",
+    "ja": "ホーム"
+  },
+  "Product": {
+    "zh": "产品",
+    "es": "Producto",
+    "ja": "製品"
+  },
+  "About Us": {
+    "zh": "关于我们",
+    "es": "Sobre nosotros",
+    "ja": "私たちについて"
+  },
+  "Contact Us": {
+    "zh": "联系我们",
+    "es": "Contacto",
+    "ja": "お問い合わせ"
+  },
+  "Primary navigation": {
+    "zh": "主导航",
+    "es": "Navegación principal",
+    "ja": "メインナビゲーション"
+  },
+  "Skip the Journey": {
+    "zh": "跳过旅程",
+    "es": "Saltar el recorrido",
+    "ja": "旅をスキップ"
+  },
+  "Open navigation": {
+    "zh": "打开导航",
+    "es": "Abrir navegación",
+    "ja": "メニューを開く"
+  },
+  "Navigation menu": {
+    "zh": "导航菜单",
+    "es": "Menú de navegación",
+    "ja": "ナビゲーションメニュー"
+  },
+  "Close navigation": {
+    "zh": "关闭导航",
+    "es": "Cerrar navegación",
+    "ja": "メニューを閉じる"
+  },
+  "Mobile navigation": {
+    "zh": "移动端导航",
+    "es": "Navegación móvil",
+    "ja": "モバイルナビゲーション"
+  },
+  "Every Stage. By Your Side.": {
+    "zh": "每一程，都有你。",
+    "es": "En cada etapa. A tu lado.",
+    "ja": "人生のどの道も、あなたのそばに。"
+  },
+  "Exploring how mobile companionship, event awareness, and trusted connections can support everyday independence.": {
+    "zh": "探索移动陪伴、事件感知与可信连接，如何支持日常生活中的自主。",
+    "es": "Exploramos cómo la compañía móvil, la detección de eventos y las conexiones de confianza pueden apoyar la autonomía cotidiana.",
+    "ja": "移動の付き添い、異変の把握、信頼できる人とのつながりが、自立した毎日をどう支えられるかを探っています。"
+  },
+  "Footer navigation": {
+    "zh": "页脚导航",
+    "es": "Navegación del pie de página",
+    "ja": "フッターナビゲーション"
+  },
+  "A student-led innovation project. Product visuals and interactive scenarios are conceptual unless identified as prototype evidence.": {
+    "zh": "学生主导的创新项目。除非明确标注为原型证据，产品视觉与交互场景均为概念展示。",
+    "es": "Proyecto de innovación estudiantil. Las imágenes y escenas interactivas son conceptuales salvo que se identifiquen como pruebas de prototipos.",
+    "ja": "学生主導のイノベーションプロジェクトです。試作機の検証と明記されていない製品画像やインタラクティブな場面は、コンセプトイメージです。"
+  },
+  "Concept presentation ·": {
+    "zh": "概念展示 ·",
+    "es": "Presentación conceptual ·",
+    "ja": "コンセプト紹介 ·"
+  },
+  "ARIEL home": {
+    "zh": "ARIEL 首页",
+    "es": "Inicio de ARIEL",
+    "ja": "ARIEL ホーム"
+  },
+  "Interactive 3D concept journey showing one person growing through five life stages with a mobile companion": {
+    "zh": "互动 3D 概念旅程：同一主角经历五个人生阶段，移动机器人始终陪伴",
+    "es": "Recorrido conceptual 3D interactivo: una persona crece a lo largo de cinco etapas junto a un compañero móvil",
+    "ja": "一人の主人公が移動パートナーと人生の5つのステージを歩む、インタラクティブな3Dコンセプト"
+  },
+  "Preparing the 3D journey…": {
+    "zh": "正在准备 3D 旅程…",
+    "es": "Preparando el recorrido 3D…",
+    "ja": "3Dの旅を準備しています…"
+  },
+  "3D view unavailable. The complete journey remains readable below.": {
+    "zh": "3D 画面暂不可用，仍可在下方阅读完整旅程。",
+    "es": "La vista 3D no está disponible. Puedes leer el recorrido completo a continuación.",
+    "ja": "3D表示を利用できません。旅の内容は引き続きお読みいただけます。"
+  },
+  "Following & Sensing": {
+    "zh": "跟随与感知",
+    "es": "Seguimiento y percepción",
+    "ja": "追従とセンシング"
+  },
+  "The forward sensor area represents the proposed sensing used to understand following relationships and potential events. Hardware selection and real-world performance remain development priorities.": {
+    "zh": "前方传感区域代表拟议的感知系统，用于理解跟随关系和潜在事件。硬件选型与真实环境表现仍是研发重点。",
+    "es": "La zona frontal representa los sensores previstos para interpretar el seguimiento y posibles eventos. La selección del hardware y el rendimiento real siguen siendo prioridades de desarrollo.",
+    "ja": "前面のセンサー部は、追従関係や異変の可能性を把握するための構想を表しています。機器の選定と実環境での性能検証は、今後の重要な開発課題です。"
+  },
+  "Carrying Space": {
+    "zh": "承载空间",
+    "es": "Espacio de carga",
+    "ja": "荷物スペース"
+  },
+  "An open, reachable top area is reserved for everyday items. Its final capacity, securing method, and accessibility will be refined through prototyping and user evaluation.": {
+    "zh": "顶部预留开放、易于取放的日常物品空间。最终容量、固定方式和易用性将通过原型开发与用户评估完善。",
+    "es": "La parte superior abierta y accesible se reserva para objetos cotidianos. La capacidad final, la sujeción y la accesibilidad se ajustarán mediante prototipos y evaluaciones con usuarios.",
+    "ja": "上部には、日用品を出し入れしやすい開放的なスペースを想定しています。容量、固定方法、利用のしやすさは、試作とユーザー評価を通じて検討します。"
+  },
+  "Mobile Base": {
+    "zh": "移动底盘",
+    "es": "Base móvil",
+    "ja": "移動ベース"
+  },
+  "A compact four-wheel base expresses the intended scale of the companion. Stability, maneuverability, and endurance must be evaluated before specifications are confirmed.": {
+    "zh": "紧凑的四轮底盘体现陪伴机器人的预期尺度。规格确认前，需要评估稳定性、机动性与续航。",
+    "es": "La base compacta de cuatro ruedas expresa la escala prevista del compañero. La estabilidad, la maniobrabilidad y la autonomía deben evaluarse antes de confirmar las especificaciones.",
+    "ja": "コンパクトな4輪ベースで、想定する大きさを表しています。仕様を確定する前に、安定性、取り回し、稼働時間を検証する必要があります。"
+  },
+  "Rotatable 3D concept model of the ARIEL wheeled robot": {
+    "zh": "可旋转的 ARIEL 轮式机器人 3D 概念模型",
+    "es": "Modelo conceptual 3D giratorio del robot con ruedas ARIEL",
+    "ja": "回転して見られる ARIEL の車輪型ロボット3Dコンセプトモデル"
+  },
+  "FORM STUDY / 01": {
+    "zh": "形态研究 / 01",
+    "es": "ESTUDIO DE FORMA / 01",
+    "ja": "形状検討 / 01"
+  },
+  "Drag to explore": {
+    "zh": "拖动查看",
+    "es": "Arrastra para explorar",
+    "ja": "ドラッグして見る"
+  },
+  "Loading concept model…": {
+    "zh": "正在加载概念模型…",
+    "es": "Cargando el modelo conceptual…",
+    "ja": "コンセプトモデルを読み込んでいます…"
+  },
+  "Interactive 3D is unavailable. Use the numbered feature explanations below.": {
+    "zh": "暂时无法使用互动 3D，请查看下方带编号的功能说明。",
+    "es": "El 3D interactivo no está disponible. Consulta las explicaciones numeradas a continuación.",
+    "ja": "インタラクティブな3D表示を利用できません。下の番号付き説明をご覧ください。"
+  },
+  "/ Product system": {
+    "zh": "/ 产品系统",
+    "es": "/ Sistema del producto",
+    "ja": "/ 製品システム"
+  },
+  "Model feature explanations": {
+    "zh": "模型功能说明",
+    "es": "Explicaciones de las funciones del modelo",
+    "ja": "モデルの機能説明"
+  },
+  "Concept scene of a person and companion on a quiet path": {
+    "zh": "一个人与陪伴机器人走在安静小路上的概念场景",
+    "es": "Escena conceptual de una persona y su compañero en un camino tranquilo",
+    "ja": "静かな小道で人とパートナーが寄り添うコンセプトシーン"
+  },
+  "Concept scene of the companion paused at the end of a path": {
+    "zh": "陪伴机器人停在小路尽头的概念场景",
+    "es": "Escena conceptual del compañero detenido al final de un camino",
+    "ja": "小道の先でパートナーが立ち止まるコンセプトシーン"
+  },
+  "Loading scene…": {
+    "zh": "正在加载场景…",
+    "es": "Cargando la escena…",
+    "ja": "シーンを読み込んでいます…"
+  },
+  "A static concept composition is shown because 3D is unavailable.": {
+    "zh": "3D 暂不可用，当前显示静态概念画面。",
+    "es": "Se muestra una composición conceptual estática porque el 3D no está disponible.",
+    "ja": "3D表示を利用できないため、静止したコンセプトイメージを表示しています。"
+  },
+  "Childhood": {
+    "zh": "儿童",
+    "es": "Infancia",
+    "ja": "子ども時代"
+  },
+  "A world waiting to be discovered.": {
+    "zh": "小小世界，等你发现。",
+    "es": "Un mundo por descubrir.",
+    "ja": "まだ知らない世界へ。"
+  },
+  "The first paths are full of questions, small adventures, and new confidence. Our story begins with the simple idea of having a companion nearby.": {
+    "zh": "最初的路上，有好奇、小小冒险，也有新生的勇气。我们的故事，从身边有一个伙伴的简单心愿开始。",
+    "es": "Los primeros caminos traen preguntas, pequeñas aventuras y confianza. Nuestra historia empieza con una idea sencilla: tener un compañero cerca.",
+    "ja": "はじめての道には、疑問や小さな冒険、新しい自信があります。そばにパートナーがいる。その素朴な願いから、物語が始まります。"
+  },
+  "A future-facing brand scenario": {
+    "zh": "面向未来的品牌情境",
+    "es": "Escenario de marca orientado al futuro",
+    "ja": "未来を描くブランドシーン"
+  },
+  "Adolescence": {
+    "zh": "少年",
+    "es": "Adolescencia",
+    "ja": "思春期"
+  },
+  "A little further. A little more independent.": {
+    "zh": "再远一点，再独立一点。",
+    "es": "Un poco más lejos. Más autonomía.",
+    "ja": "少し遠くへ。\n少し自分の力で。"
+  },
+  "Familiar streets begin to lead somewhere new. As routines change, the idea of companionship grows with them.": {
+    "zh": "熟悉的街道，开始通往新的地方。生活习惯在变化，陪伴的意义也一同成长。",
+    "es": "Las calles conocidas llevan a lugares nuevos. Al cambiar las rutinas, también crece la idea de compañía.",
+    "ja": "いつもの道が、新しい場所につながっていく。暮らしの変化とともに、寄り添うことの意味も育っていきます。"
+  },
+  "Young Adulthood": {
+    "zh": "青年",
+    "es": "Juventud",
+    "ja": "青年期"
+  },
+  "Your own direction. A companion alongside.": {
+    "zh": "自己的方向，身边的伙伴。",
+    "es": "Tu rumbo. Con compañía.",
+    "ja": "自分の道を、\nパートナーと。"
+  },
+  "For women seeking additional support during independent travel, we are designing a mobile companion that can follow, carry essentials, and help connect relevant event information with trusted contacts.": {
+    "zh": "面向希望独自出行时获得额外支持的女性，我们正在设计可随行、承载必需品，并帮助将相关事件信息连接至可信联系人的移动伙伴。",
+    "es": "Para mujeres que buscan apoyo al desplazarse por su cuenta, diseñamos un compañero que siga sus pasos, lleve lo necesario y comparta información relevante con contactos de confianza.",
+    "ja": "一人での外出に支援を求める女性に向けて、追従、荷物運搬、信頼できる人への異変の共有を助けるパートナーを設計しています。"
+  },
+  "Proposed everyday travel support": {
+    "zh": "日常出行支持构想",
+    "es": "Apoyo propuesto para el día a día",
+    "ja": "日常の外出支援の構想"
+  },
+  "Midlife": {
+    "zh": "中年",
+    "es": "Madurez",
+    "ja": "中年期"
+  },
+  "A little time. Just for you.": {
+    "zh": "留一点时间，给自己。",
+    "es": "Un momento para ti.",
+    "ja": "自分のための、\nひとときを。"
+  },
+  "Between everyday responsibilities, there is still time for fresh air, a steady pace, and a moment of your own. A companion alongside, as the city gives way to the riverside.": {
+    "zh": "日常责任之外，仍可以留一点时间，呼吸新鲜空气，找回自己的节奏。城市渐渐让位于河岸，伙伴依然随行。",
+    "es": "Entre las responsabilidades, queda espacio para respirar, avanzar a tu ritmo y dedicarte un momento. La ciudad da paso a la ribera; tu compañero sigue a tu lado.",
+    "ja": "忙しい毎日の中にも、外の空気を吸い、自分のペースを取り戻す時間を。街から川辺へ、パートナーとともに進みます。"
+  },
+  "An everyday companionship concept": {
+    "zh": "日常陪伴概念",
+    "es": "Concepto de compañía cotidiana",
+    "ja": "日常に寄り添うコンセプト"
+  },
+  "Later Life": {
+    "zh": "老年",
+    "es": "Etapa sénior",
+    "ja": "シニア期"
+  },
+  "Still curious. Still going.": {
+    "zh": "好奇依旧，脚步不停。",
+    "es": "La curiosidad sigue. Tú también.",
+    "ja": "好奇心と、\nこれからも。"
+  },
+  "Later life should leave room for familiar walks and new destinations. We are exploring how following support and event awareness can help older adults maintain everyday independence.": {
+    "zh": "人生后半程，仍该有熟悉的散步，也有新的目的地。我们正探索跟随支持与事件感知，如何帮助老年人保持日常自主。",
+    "es": "Siempre hay lugar para paseos conocidos y nuevos destinos. Exploramos cómo el seguimiento y la detección de eventos pueden apoyar la autonomía de las personas mayores.",
+    "ja": "なじみの散歩道も、新しい行き先も。追従支援や異変の把握が、高齢の方の自立した毎日をどう支えられるかを探っています。"
+  },
+  "Proposed support for older adults": {
+    "zh": "老年生活支持构想",
+    "es": "Apoyo propuesto para personas mayores",
+    "ja": "高齢の方への支援の構想"
+  },
+  "Follow Your Lead": {
+    "zh": "随你前行",
+    "es": "Sigue tus pasos",
+    "ja": "あなたの歩みに合わせる"
+  },
+  "Designed to accompany a user along everyday routes.": {
+    "zh": "旨在沿日常路线陪伴用户。",
+    "es": "Diseñado para acompañar al usuario en sus rutas cotidianas.",
+    "ja": "日常の経路で、利用者に寄り添うことを目指します。"
+  },
+  "Carry the Essentials": {
+    "zh": "承载日常",
+    "es": "Lleva lo esencial",
+    "ja": "必要な荷物を運ぶ"
+  },
+  "Space for the items that come with daily life.": {
+    "zh": "为日常随身物品留出空间。",
+    "es": "Espacio para los objetos que forman parte de tu día.",
+    "ja": "日々の持ち物を載せるスペースを備える構想です。"
+  },
+  "Recognize Potential Events": {
+    "zh": "识别潜在事件",
+    "es": "Reconoce posibles eventos",
+    "ja": "異変の可能性を捉える"
+  },
+  "Explore the detection of possible falls and unusual situations.": {
+    "zh": "探索可能跌倒及异常情况的检测。",
+    "es": "Explora la detección de posibles caídas y situaciones inusuales.",
+    "ja": "転倒の可能性や、普段と異なる状況の検知を検討します。"
+  },
+  "Connect with Trusted People": {
+    "zh": "连接可信的人",
+    "es": "Conecta con personas de confianza",
+    "ja": "信頼できる人につなぐ"
+  },
+  "Share relevant alerts and records under authorized conditions.": {
+    "zh": "在授权条件下共享相关提醒与记录。",
+    "es": "Comparte avisos y registros pertinentes bajo autorización.",
+    "ja": "許可された範囲で、必要な通知や記録を共有します。"
+  },
+  "For Women": {
+    "zh": "面向女性",
+    "es": "Para mujeres",
+    "ja": "女性の方へ"
+  },
+  "Additional companionship and connected event support during independent everyday travel.": {
+    "zh": "在独自日常出行时，提供额外陪伴与互联事件支持。",
+    "es": "Compañía adicional y apoyo conectado ante eventos durante los desplazamientos cotidianos independientes.",
+    "ja": "一人での日常の外出に、追加の付き添いと異変を伝える支援を。"
+  },
+  "For Older Adults": {
+    "zh": "面向老年人",
+    "es": "Para personas mayores",
+    "ja": "高齢の方へ"
+  },
+  "Following and carrying support, with potential event detection designed around everyday mobility needs.": {
+    "zh": "围绕日常移动需求，提供跟随、承载支持与潜在事件检测。",
+    "es": "Apoyo de seguimiento y carga, con posible detección de eventos centrada en las necesidades de movilidad diaria.",
+    "ja": "日々の移動のニーズに合わせた追従、荷物運搬、異変の可能性の検知を。"
+  },
+  "For Families and Trusted Contacts": {
+    "zh": "面向家人与可信联系人",
+    "es": "Para familias y contactos de confianza",
+    "ja": "ご家族や信頼できる連絡先の方へ"
+  },
+  "Relevant information that can help people understand an event and decide how to respond.": {
+    "zh": "提供相关信息，帮助人们了解事件并决定如何回应。",
+    "es": "Información pertinente para comprender un evento y decidir cómo responder.",
+    "ja": "状況を理解し、どのように対応するかを考えるための情報を。"
+  },
+  "For Community and Eldercare Organizations": {
+    "zh": "面向社区与养老机构",
+    "es": "Para comunidades y entidades de atención a mayores",
+    "ja": "地域団体・高齢者支援の組織へ"
+  },
+  "Potential pilot deployments with onboarding, maintenance, and defined responsibilities.": {
+    "zh": "探索包含使用培训、维护与明确职责的试点部署。",
+    "es": "Posibles pruebas con formación inicial, mantenimiento y responsabilidades definidas.",
+    "ja": "利用開始の支援、保守、役割の明確化を含む試験導入を検討しています。"
+  },
+  "Follow": {
+    "zh": "跟随",
+    "es": "Seguir",
+    "ja": "追従"
+  },
+  "The companion is designed to maintain a suitable following relationship as the user moves.": {
+    "zh": "陪伴机器人旨在随用户移动，保持适当的跟随关系。",
+    "es": "El compañero está diseñado para mantener una relación de seguimiento adecuada mientras el usuario se mueve.",
+    "ja": "利用者の移動に合わせて、適切な距離や位置で追従することを目指します。"
+  },
+  "Detect": {
+    "zh": "检测",
+    "es": "Detectar",
+    "ja": "検知"
+  },
+  "Sensor information is used to explore the recognition of possible falls or unusual events. Detection performance must be evaluated in real conditions.": {
+    "zh": "使用传感信息探索识别可能的跌倒或异常事件。检测表现必须在真实条件下评估。",
+    "es": "La información de sensores permite explorar la detección de posibles caídas o eventos inusuales. Su rendimiento debe evaluarse en condiciones reales.",
+    "ja": "センサー情報から、転倒の可能性や異変の検知を検討します。検知性能は実際の環境で評価する必要があります。"
+  },
+  "Record": {
+    "zh": "记录",
+    "es": "Registrar",
+    "ja": "記録"
+  },
+  "Relevant event information can be organized to support later review, with privacy and evidence integrity considered in the design.": {
+    "zh": "整理相关事件信息，支持后续回看，并在设计中考虑隐私与证据完整性。",
+    "es": "La información relevante puede organizarse para su revisión posterior, considerando la privacidad y la integridad de las pruebas.",
+    "ja": "後から確認できるよう関連情報を整理し、プライバシーと証拠の完全性に配慮して設計します。"
+  },
+  "Notify": {
+    "zh": "通知",
+    "es": "Notificar",
+    "ja": "通知"
+  },
+  "Authorized notifications can share relevant information with selected trusted contacts.": {
+    "zh": "经授权的通知可将相关信息分享给选定的可信联系人。",
+    "es": "Las notificaciones autorizadas pueden compartir información pertinente con contactos de confianza seleccionados.",
+    "ja": "許可に基づく通知で、選択した信頼できる連絡先に必要な情報を共有できます。"
+  },
+  "Following reliability": {
+    "zh": "跟随可靠性",
+    "es": "Fiabilidad del seguimiento",
+    "ja": "追従の信頼性"
+  },
+  "Event-detection precision and missed events": {
+    "zh": "事件检测准确性与漏检",
+    "es": "Precisión de detección y eventos omitidos",
+    "ja": "異変検知の精度と見逃し"
+  },
+  "False alarms": {
+    "zh": "误报",
+    "es": "Falsas alarmas",
+    "ja": "誤報"
+  },
+  "Notification latency": {
+    "zh": "通知延迟",
+    "es": "Latencia de las notificaciones",
+    "ja": "通知の遅延"
+  },
+  "Location accuracy": {
+    "zh": "定位准确性",
+    "es": "Precisión de ubicación",
+    "ja": "位置情報の精度"
+  },
+  "Battery endurance": {
+    "zh": "电池续航",
+    "es": "Autonomía de la batería",
+    "ja": "バッテリーの稼働時間"
+  },
+  "Evidence integrity": {
+    "zh": "证据完整性",
+    "es": "Integridad de las pruebas",
+    "ja": "証拠の完全性"
+  },
+  "Everyday usability": {
+    "zh": "日常易用性",
+    "es": "Facilidad de uso cotidiano",
+    "ja": "日常での使いやすさ"
+  },
+  "Personal Interest": {
+    "zh": "个人意向",
+    "es": "Interés personal",
+    "ja": "個人でのご関心"
+  },
+  "Learn about the concept and share your everyday needs.": {
+    "zh": "了解概念，分享你的日常需求。",
+    "es": "Conoce el concepto y comparte tus necesidades cotidianas.",
+    "ja": "構想を知り、日々のニーズをお聞かせください。"
+  },
+  "Pilot & Institutional Use": {
+    "zh": "试点与机构使用",
+    "es": "Pruebas y uso institucional",
+    "ja": "試験導入・施設での利用"
+  },
+  "Explore potential trials in communities, eldercare settings, or family-service organizations.": {
+    "zh": "探索在社区、养老场景或家庭服务机构开展试点的可能。",
+    "es": "Explora posibles pruebas en comunidades, centros de atención a mayores u organizaciones de apoyo a familias.",
+    "ja": "地域、高齢者施設、家族支援の組織での試験導入についてご相談ください。"
+  },
+  "Technical & Research Collaboration": {
+    "zh": "技术与研究合作",
+    "es": "Colaboración técnica y de investigación",
+    "ja": "技術・研究での協力"
+  },
+  "Discuss robotics, event detection, privacy, evaluation, or product development.": {
+    "zh": "交流机器人技术、事件检测、隐私、评估或产品研发。",
+    "es": "Conversemos sobre robótica, detección de eventos, privacidad, evaluación o desarrollo del producto.",
+    "ja": "ロボット技術、異変の検知、プライバシー、評価、製品開発について意見を交わしませんか。"
+  },
+  "Change language": {
+    "zh": "切换语言",
+    "es": "Cambiar idioma",
+    "ja": "言語を変更"
+  },
+  "Go to {stage}": {
+    "zh": "前往{stage}阶段",
+    "es": "Ir a {stage}",
+    "ja": "{stage}へ移動"
+  },
+  "{step} concept illustration": {
+    "zh": "{step}概念示意",
+    "es": "Ilustración conceptual: {step}",
+    "ja": "{step}のコンセプト図"
+  },
+  "ARIEL — Website Enquiry": {
+    "zh": "ARIEL — 网站咨询",
+    "es": "ARIEL — Consulta del sitio web",
+    "ja": "ARIEL — ウェブサイトからのお問い合わせ"
+  },
+  "Not provided": {
+    "zh": "未填写",
+    "es": "No indicado",
+    "ja": "記入なし"
+  },
+  "Interest": {
+    "zh": "咨询类型",
+    "es": "Interés",
+    "ja": "お問い合わせの種類"
+  },
+  "Message:": {
+    "zh": "咨询内容：",
+    "es": "Mensaje:",
+    "ja": "お問い合わせ内容："
+  },
+  "BOOKS & COFFEE": {
+    "zh": "书店 · 咖啡",
+    "es": "LIBROS Y CAFÉ",
+    "ja": "本とコーヒー"
+  },
+  "FRESH / DAILY": {
+    "zh": "每日鲜蔬",
+    "es": "FRESCO CADA DÍA",
+    "ja": "毎日の新鮮野菜"
+  },
+  "Our team": {
+    "zh": "我们的团队",
+    "es": "Nuestro equipo",
+    "ja": "私たちのチーム"
+  },
+  "The people behind the journey.": {
+    "zh": "每一程背后的我们。",
+    "es": "Las personas detrás del camino.",
+    "ja": "この歩みをつくる仲間たち。"
+  },
+  "Different perspectives. One shared direction.": {
+    "zh": "不同的视角，共同的方向。",
+    "es": "Distintas perspectivas. Un rumbo compartido.",
+    "ja": "異なる視点から、同じ未来へ。"
+  },
+  "Team member {number}": {
+    "zh": "团队成员 {number}",
+    "es": "Integrante {number}",
+    "ja": "メンバー {number}"
+  },
+  "Profile coming soon": {
+    "zh": "简介待补充",
+    "es": "Perfil próximamente",
+    "ja": "プロフィールは近日公開"
+  },
+  "A personal introduction will be shared here soon. Get to know the interests, ideas, and experience behind each member of our team.": {
+    "zh": "个人介绍即将补充。在这里认识每位成员的兴趣、想法，以及一路走来的经历。",
+    "es": "Pronto compartiremos una presentación personal: los intereses, las ideas y la experiencia de cada integrante del equipo.",
+    "ja": "一人ひとりの興味やアイデア、これまでの経験をご紹介する予定です。どうぞお楽しみに。"
+  },
+  "About {name}": {
+    "zh": "了解{name}",
+    "es": "Conoce a {name}",
+    "ja": "{name}について"
+  },
+  "Portrait of {name}": {
+    "zh": "{name}的形象照",
+    "es": "Retrato de {name}",
+    "ja": "{name}のポートレート"
+  },
+  "Portrait to come": {
+    "zh": "形象照待补充",
+    "es": "Retrato próximamente",
+    "ja": "写真は近日公開"
+  },
+  "A little about me": {
+    "zh": "关于我",
+    "es": "Un poco sobre mí",
+    "ja": "私について"
+  },
+  "Hover over a portrait, or select a card, to get to know us.": {
+    "zh": "悬停或点击人物卡片，了解更多。",
+    "es": "Pasa el cursor sobre un retrato o selecciona una tarjeta para conocernos.",
+    "ja": "写真にカーソルを合わせるか、カードを選ぶと紹介をご覧いただけます。"
+  }
+}
