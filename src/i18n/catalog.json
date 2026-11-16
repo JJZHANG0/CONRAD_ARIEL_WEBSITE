@@ -1698,5 +1698,15 @@
     "zh": "看看我们的进展",
     "es": "Ver nuestros avances",
     "ja": "進捗を見る"
+  },
+  "ARIEL companion with a family in a community courtyard": {
+    "zh": "ARIEL 在社区庭院里陪伴家人",
+    "es": "ARIEL acompaña a una familia en un patio comunitario",
+    "ja": "地域の中庭で家族に寄り添うARIEL"
+  },
+  "Actual screens from our iOS demo. Simulated data; hardware and cloud services are not yet connected.": {
+    "zh": "来自 iOS 演示版的真实界面。数据为模拟数据，尚未接入硬件与云服务。",
+    "es": "Pantallas reales de nuestra demo de iOS. Datos simulados; el hardware y los servicios en la nube aún no están conectados.",
+    "ja": "iOSデモ版の実際の画面です。データはシミュレーションで、ハードウェアとクラウドサービスは未接続です。"
   }
 }

@@ -2,7 +2,6 @@ import { useTranslation } from '../i18n/useTranslation'
 import { useEffect, useState } from 'react'
 import { Check, Clipboard, FlaskConical, HandHeart, UsersRound } from 'lucide-react'
 import { useSearchParams } from 'react-router'
-import MomentScene from '../scene/MomentScene'
 import { enquiryTypes } from '../data/content'
 
 const interestOptions = ['Personal Use', 'Community / Eldercare Pilot', 'Technical Collaboration', 'General Enquiry']
@@ -94,7 +93,7 @@ export default function Contact() {
       <section className="contact-hero section--warm">
         <div className="page-width contact-hero__grid">
           <div><p className="eyebrow">{t("Contact the project")}</p><h1>{t("Let’s take the next")}{' '}{t("step together.")}</h1><p>{t("Interested in the concept, a future pilot, or a possible collaboration? Tell us what you would like to explore.")}</p></div>
-          <MomentScene variant="contact" />
+          <figure className="contact-concept"><img src="./posters/05-contact.webp" width="1672" height="941" alt={t("ARIEL companion with a family in a community courtyard")} fetchPriority="high" /><figcaption>{t("Concept Visualization")}</figcaption></figure>
         </div>
       </section>
 

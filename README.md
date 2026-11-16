@@ -125,8 +125,12 @@ npx eslint src/scene/JourneyCharacter.ts src/scene/JourneyCanvas.tsx
 - 每次完整打开或刷新显示四语欢迎层，记住上次语言；站内路由切换不重复弹窗。导航使用支持键盘的自定义菜单。
 - 中文少年、中年标题按指定位置断行；首页底部改为产品图与简短入口。
 - 产品页模型按 RobotHero / RobotTop 两张原图重建，隐藏面仍为推定形体，不是尺寸确认 CAD。
-- 五组真实 App 演示截图可以切换、放大；中文截图不会伪装成四语 App。所有新增位图为 WebP。
-- 四步轮播支持按钮、方向键、触摸滑动；当前使用团队既有素材。后续海报提示词和接入步骤：`docs/ARIEL-poster-prompts.txt`。
+- 五组真实 App 演示截图可以切换、放大。英文网站显示实际英文截图，中文网站显示中文截图；西语、日语网站使用英文截图。所有新增位图为 WebP。
+- 四步轮播支持按钮、方向键、触摸滑动，现已按顺序接入用户提供的四张海报。海报提示词和后续替换步骤：`docs/ARIEL-poster-prompts.txt`。
 - About 文案精简，保留五张团队卡片。
 
 素材记录：`docs/ASSET-SOURCES.md`。本轮验收截图：`../verification/revision-brief/final/`。
+
+### 海报与语言截图更新
+
+Contact Us 首屏使用用户提供的第五张图；轮播与联系页保留原始宽屏比例。英文 App 图片保存在 `public/media/en/`，中文图片继续使用 `public/media/`。来源和导出说明见 `docs/ASSET-SOURCES.md`。

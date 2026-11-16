@@ -5,11 +5,12 @@ import { workflowMedia } from '../data/workflowMedia'
 import { useTranslation } from '../i18n/useTranslation'
 
 export default function WorkflowCarousel() {
-  const { t } = useTranslation()
+  const { t, locale } = useTranslation()
   const [active,setActive] = useState(0)
   const [failed,setFailed] = useState<string[]>([])
   const start = useRef<number | null>(null)
   const step = workflow[active], media = workflowMedia[active]
+  const fallback = media.kind === 'screen' && locale !== 'zh' ? media.fallback.replace('/media/', '/media/en/') : media.fallback
   const showPoster = Boolean(media.poster && !failed.includes(media.poster))
   const change = (delta:number) => setActive(current=>(current+delta+workflow.length)%workflow.length)
   return <section className="section workflow-section" aria-label={t('Companion workflow')}>
@@ -22,7 +23,7 @@ export default function WorkflowCarousel() {
         onPointerCancel={()=>{start.current=null}}>
         <div className={`workflow-media workflow-media--${showPoster?'poster':media.kind}`} key={active}>
           <span className="workflow-ghost" aria-hidden="true">0{active+1}</span>
-          <img src={showPoster?media.poster:media.fallback} alt={t('{step} concept illustration',{step:t(step.name)})} loading="lazy" decoding="async" onError={()=>{if(showPoster)setFailed(previous=>[...previous,media.poster])}}/>
+          <img src={showPoster?media.poster:fallback} alt={t('{step} concept illustration',{step:t(step.name)})} loading="lazy" decoding="async" onError={()=>{if(showPoster)setFailed(previous=>[...previous,media.poster])}}/>
           <span className="workflow-media__caption">{t(showPoster?'Concept Visualization':'Concept image / App demo')}</span>
         </div>
         <div className="workflow-story" aria-live="polite"><p className="eyebrow">0{active+1} / 04</p><h3>{t(step.name)}</h3><p>{t(step.body)}</p>
