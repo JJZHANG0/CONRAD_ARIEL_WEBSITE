@@ -1339,20 +1339,80 @@
     "es": "Distintas perspectivas. Un rumbo compartido.",
     "ja": "異なる視点から、同じ未来へ。"
   },
-  "Team member {number}": {
-    "zh": "团队成员 {number}",
-    "es": "Integrante {number}",
-    "ja": "メンバー {number}"
+  "Sicheng Yang": {
+    "zh": "杨思铖",
+    "es": "Sicheng Yang",
+    "ja": "Sicheng Yang"
   },
-  "Profile coming soon": {
-    "zh": "简介待补充",
-    "es": "Perfil próximamente",
-    "ja": "プロフィールは近日公開"
+  "Chenyue Xie": {
+    "zh": "谢辰悦",
+    "es": "Chenyue Xie",
+    "ja": "Chenyue Xie"
   },
-  "A personal introduction will be shared here soon. Get to know the interests, ideas, and experience behind each member of our team.": {
-    "zh": "个人介绍即将补充。在这里认识每位成员的兴趣、想法，以及一路走来的经历。",
-    "es": "Pronto compartiremos una presentación personal: los intereses, las ideas y la experiencia de cada integrante del equipo.",
-    "ja": "一人ひとりの興味やアイデア、これまでの経験をご紹介する予定です。どうぞお楽しみに。"
+  "Jingxin Ren": {
+    "zh": "任景新",
+    "es": "Jingxin Ren",
+    "ja": "Jingxin Ren"
+  },
+  "Junfeng Hou": {
+    "zh": "侯珺沣",
+    "es": "Junfeng Hou",
+    "ja": "Junfeng Hou"
+  },
+  "Lirui Yang": {
+    "zh": "杨力瑞",
+    "es": "Lirui Yang",
+    "ja": "Lirui Yang"
+  },
+  "Team captain": {
+    "zh": "队长",
+    "es": "Capitán del equipo",
+    "ja": "チームキャプテン"
+  },
+  "I guide our team from the first idea to the prototype, setting priorities along the way.": {
+    "zh": "我带领团队确定 ARIEL 的方向，协调大家的分工，一起把想法做成原型。",
+    "es": "Marco el rumbo de ARIEL y coordino al equipo desde la idea hasta el prototipo.",
+    "ja": "チームの方針を決め、アイデアを試作機にするまでの作業を取りまとめています。"
+  },
+  "Business development lead": {
+    "zh": "商务拓展负责人",
+    "es": "Responsable de desarrollo de negocio",
+    "ja": "事業開発責任者"
+  },
+  "I study what families need, seek partners and plan how to bring ARIEL to market.": {
+    "zh": "我调研家庭的出行需求，拓展商务合作，制定 ARIEL 的商业化策略。",
+    "es": "Investigo qué necesitan las familias, busco socios y preparo el lanzamiento de ARIEL.",
+    "ja": "市場調査で家族のニーズを探り、提携先を開拓し、ARIELの販売戦略を立てています。"
+  },
+  "Mechanical design": {
+    "zh": "机械与结构设计",
+    "es": "Diseño mecánico y estructural",
+    "ja": "機械・構造設計"
+  },
+  "I design ARIEL’s structure, from the wheeled base to the storage compartment.": {
+    "zh": "我负责 ARIEL 的机械结构设计，规划四轮底盘、电池和储物舱的布局。",
+    "es": "Diseño la estructura de ARIEL, desde el chasis hasta el espacio de carga.",
+    "ja": "四輪の車体から上部の収納スペースまで、ARIELの機構と部品の配置を設計しています。"
+  },
+  "Technical lead": {
+    "zh": "技术负责人",
+    "es": "Responsable de tecnología",
+    "ja": "技術責任者"
+  },
+  "I design ARIEL’s systems and connect tracking algorithms to motor control.": {
+    "zh": "我设计机器人的技术架构，把跟踪算法和电机控制结合起来，让 ARIEL 跟上人的脚步。",
+    "es": "Diseño los sistemas de ARIEL y conecto el seguimiento con el control de los motores.",
+    "ja": "ロボットのシステムを設計し、追跡アルゴリズムとモーター制御を組み合わせて、人の歩みに合わせます。"
+  },
+  "Chief Product Officer": {
+    "zh": "首席产品官（CPO）",
+    "es": "Director de producto",
+    "ja": "最高製品責任者（CPO）"
+  },
+  "I lead product development and design how ARIEL follows people and carries bags.": {
+    "zh": "我负责 ARIEL 的产品设计与开发，关注它怎样跟上人的步伐、帮人携带物品。",
+    "es": "Dirijo el diseño de ARIEL para que siga el paso de las personas y lleve sus bolsas.",
+    "ja": "ARIELの製品設計と開発を担当し、人の歩く速さに合わせて荷物を運べるよう工夫しています。"
   },
   "About {name}": {
     "zh": "了解{name}",

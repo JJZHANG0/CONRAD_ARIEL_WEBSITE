@@ -500,7 +500,7 @@ html:lang(ja) .stage-copy h2 { white-space: pre-line; }
 .team-profiles__intro { flex: 0 1 270px; display: flex; align-items: end; gap: 22px; margin: 0 0 6px; color: var(--text-muted); font-size: 15px; }
 .team-profiles__intro svg { flex-shrink: 0; }
 .team-profiles__row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.3vw, 24px); }
-.profile-card { position: relative; min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; transition: transform 250ms ease, box-shadow 250ms ease; --portrait-tint: #c8d3ce; }
+.profile-card { position: relative; container-type: inline-size; min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; transition: transform 250ms ease, box-shadow 250ms ease; --portrait-tint: #c8d3ce; }
 .profile-card:nth-child(2) { --portrait-tint: #ccd8df; }
 .profile-card:nth-child(3) { --portrait-tint: #d9cdbd; }
 .profile-card:nth-child(4) { --portrait-tint: #c5cebb; }
@@ -682,6 +682,14 @@ html:lang(zh) .stage-copy { max-width: calc(620px + var(--copy-gain)); }
 .profile-card__number { color: #26313d; }
 .profile-card__bio { background: linear-gradient(180deg,#10111300 12%,#101113eb 48%,#101113); }
 .profile-card__bio .profile-card__bio-label { color: #a4c3ff; }
+@container (max-width: 240px) {
+  .profile-card__bio {
+    padding: 16px;
+    background: linear-gradient(180deg, #10111300, #101113eb 32%, #101113);
+  }
+  .profile-card__bio p { line-height: 1.5; }
+  .profile-card__bio .profile-card__bio-label { margin-bottom: 8px; }
+}
 @media (max-width: 767px) {
   html:lang(zh) .stage-copy h2 { font-size: clamp(2rem,8.5vw,3.3rem); }
   .development-feature, .app-showcase__grid, .about-story__grid, .workflow-carousel { grid-template-columns: 1fr; }

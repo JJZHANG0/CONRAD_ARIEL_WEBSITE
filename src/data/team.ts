@@ -1,5 +1,4 @@
-// Replace each member's photo, name, role and bio here when profiles are ready.
-// Photos live in public/team/; photoPosition sets the crop without changing the layout.
+// Keep public/team/ paths relative for GitHub Pages subdirectory deployments.
 export type TeamMember = {
   id: string
   name: string
@@ -8,17 +7,46 @@ export type TeamMember = {
   photo: string
   photoPosition: string
 }
-const pendingProfile = {
-  name: 'Team member {number}',
-  role: 'Profile coming soon',
-  bio: 'A personal introduction will be shared here soon. Get to know the interests, ideas, and experience behind each member of our team.',
-}
-// Each record can override name, role and bio after ...pendingProfile.
-// Example photo path: 'team/member-01.webp'. Keep an empty path for the placeholder.
+
 export const teamMembers: TeamMember[] = [
-  { ...pendingProfile, id: '01', photo: '', photoPosition: '50% 35%' },
-  { ...pendingProfile, id: '02', photo: '', photoPosition: '50% 35%' },
-  { ...pendingProfile, id: '03', photo: '', photoPosition: '50% 35%' },
-  { ...pendingProfile, id: '04', photo: '', photoPosition: '50% 35%' },
-  { ...pendingProfile, id: '05', photo: '', photoPosition: '50% 35%' },
+  {
+    id: '01',
+    name: 'Sicheng Yang',
+    role: 'Team captain',
+    bio: 'I guide our team from the first idea to the prototype, setting priorities along the way.',
+    photo: 'team/sicheng-yang.webp',
+    photoPosition: '50% 35%',
+  },
+  {
+    id: '02',
+    name: 'Chenyue Xie',
+    role: 'Business development lead',
+    bio: 'I study what families need, seek partners and plan how to bring ARIEL to market.',
+    photo: 'team/chenyue-xie.webp',
+    photoPosition: '50% 35%',
+  },
+  {
+    id: '03',
+    name: 'Jingxin Ren',
+    role: 'Mechanical design',
+    bio: 'I design ARIEL’s structure, from the wheeled base to the storage compartment.',
+    photo: 'team/jingxin-ren.webp',
+    photoPosition: '50% 35%',
+  },
+  {
+    id: '04',
+    name: 'Junfeng Hou',
+    role: 'Technical lead',
+    bio: 'I design ARIEL’s systems and connect tracking algorithms to motor control.',
+    photo: 'team/junfeng-hou.webp',
+    photoPosition: '50% 35%',
+  },
+  {
+    id: '05',
+    name: 'Lirui Yang',
+    role: 'Chief Product Officer',
+    bio: 'I lead product development and design how ARIEL follows people and carries bags.',
+    photo: 'team/lirui-yang.webp',
+    photoPosition: '50% 35%',
+  },
 ]
